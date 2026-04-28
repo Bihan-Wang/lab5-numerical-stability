@@ -1,0 +1,24 @@
+data:
+  raw_audio_dir: data/raw/audio
+  metadata_csv: data/raw/metadata_RUFR.csv
+  word_occurrences_csv: data/raw/audio/RUFRcorr.csv
+  corpus_dir: data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only
+  manifest_csv: data/processed/manifest.csv
+
+model:
+  name: facebook/wav2vec2-base
+  pooling: mean
+
+features:
+  reference_dir: features/float64
+  precision_root: features
+  quantization: global_symmetric_int8
+
+analysis:
+  distance_metric: cosine
+  min_repetitions_per_speaker_word: 2
+  precisions:
+    - float64
+    - float32
+    - float16
+    - int8

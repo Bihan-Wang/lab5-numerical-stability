@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450.0" y="32" text-anchor="middle" font-family="Arial" font-size="22">Mean intra- and inter-speaker distance</text>
+<text x="24" y="260.0" text-anchor="middle" font-family="Arial" font-size="14" transform="rotate(-90 24 260.0)">cosine distance</text>
+<line x1="80" y1="440" x2="870" y2="440" stroke="#333"/>
+<line x1="80" y1="60" x2="80" y2="440" stroke="#333"/>
+<line x1="75" y1="440.0" x2="870" y2="440.0" stroke="#e0e0e0"/>
+<text x="70" y="444.0" text-anchor="end" font-family="Arial" font-size="12">0</text>
+<line x1="75" y1="364.0" x2="870" y2="364.0" stroke="#e0e0e0"/>
+<text x="70" y="368.0" text-anchor="end" font-family="Arial" font-size="12">0.0538</text>
+<line x1="75" y1="288.0" x2="870" y2="288.0" stroke="#e0e0e0"/>
+<text x="70" y="292.0" text-anchor="end" font-family="Arial" font-size="12">0.108</text>
+<line x1="75" y1="212.0" x2="870" y2="212.0" stroke="#e0e0e0"/>
+<text x="70" y="216.0" text-anchor="end" font-family="Arial" font-size="12">0.161</text>
+<line x1="75" y1="136.0" x2="870" y2="136.0" stroke="#e0e0e0"/>
+<text x="70" y="140.0" text-anchor="end" font-family="Arial" font-size="12">0.215</text>
+<line x1="75" y1="60.0" x2="870" y2="60.0" stroke="#e0e0e0"/>
+<text x="70" y="64.0" text-anchor="end" font-family="Arial" font-size="12">0.269</text>
+<text x="178.75" y="485" text-anchor="middle" font-family="Arial" font-size="13">float64</text>
+<rect x="112.9" y="142.6" width="49.4" height="297.4" fill="#4f9d69"/>
+<rect x="178.8" y="60.5" width="49.4" height="379.5" fill="#b84747"/>
+<text x="376.25" y="485" text-anchor="middle" font-family="Arial" font-size="13">float32</text>
+<rect x="310.4" y="142.6" width="49.4" height="297.4" fill="#4f9d69"/>
+<rect x="376.2" y="60.5" width="49.4" height="379.5" fill="#b84747"/>
+<text x="573.75" y="485" text-anchor="middle" font-family="Arial" font-size="13">float16</text>
+<rect x="507.9" y="142.6" width="49.4" height="297.4" fill="#4f9d69"/>
+<rect x="573.8" y="60.5" width="49.4" height="379.5" fill="#b84747"/>
+<text x="771.25" y="485" text-anchor="middle" font-family="Arial" font-size="13">int8</text>
+<rect x="705.4" y="142.1" width="49.4" height="297.9" fill="#4f9d69"/>
+<rect x="771.2" y="60.0" width="49.4" height="380.0" fill="#b84747"/>
+<rect x="80" y="491" width="14" height="14" fill="#4f9d69"/>
+<text x="100" y="502" font-family="Arial" font-size="13">intra</text>
+<rect x="230" y="491" width="14" height="14" fill="#b84747"/>
+<text x="250" y="502" font-family="Arial" font-size="13">inter</text>
+</svg>

@@ -1,0 +1,175 @@
+schema: '2.0'
+stages:
+  prepare_data:
+    cmd: .venv/bin/python src/prepare_data.py --config config.yaml
+    deps:
+    - path: config.yaml
+      hash: md5
+      md5: ecb07c611c3cf6628d69799f64233b17
+      size: 552
+    - path: data/raw
+      hash: md5
+      md5: 35927b7ea3813c32dd7afd4ec249af60.dir
+      size: 738334106
+      nfiles: 5934
+    - path: data/raw/audio/RUFRcorr.csv
+      hash: md5
+      md5: cd26f4bd0212e8b58b97bb16ecdb58c8
+      size: 540
+    - path: data/raw/metadata_RUFR.csv
+      hash: md5
+      md5: c1436dcbae5e46962e5db6c7b26f0043
+      size: 580
+    - path: src/common.py
+      hash: md5
+      md5: 47952defb8651ec3fdb045bb323cc57e
+      size: 2825
+    - path: src/prepare_data.py
+      hash: md5
+      md5: 91a8e6a113ce7419fa96564d7d615843
+      size: 4278
+    outs:
+    - path: data/processed/manifest.csv
+      hash: md5
+      md5: c3e13d6b8b7914b4e44bc359839a7a12
+      size: 187858
+  extract_features:
+    cmd: .venv/bin/python src/extract_features.py --config config.yaml
+    deps:
+    - path: config.yaml
+      hash: md5
+      md5: ecb07c611c3cf6628d69799f64233b17
+      size: 552
+    - path: data/processed/manifest.csv
+      hash: md5
+      md5: c3e13d6b8b7914b4e44bc359839a7a12
+      size: 187858
+    - path: src/common.py
+      hash: md5
+      md5: 47952defb8651ec3fdb045bb323cc57e
+      size: 2825
+    - path: src/extract_features.py
+      hash: md5
+      md5: 81f2c8ecb5ece8fa5fcc928d5aa8b594
+      size: 3637
+    outs:
+    - path: features/float64/metadata.csv
+      hash: md5
+      md5: c3e13d6b8b7914b4e44bc359839a7a12
+      size: 187858
+    - path: features/float64/representations.npz
+      hash: md5
+      md5: 1a92c46438aa53fd22ccd3c4379bb848
+      size: 4535407
+  convert_precision:
+    cmd: .venv/bin/python src/convert_precision.py --config config.yaml
+    deps:
+    - path: config.yaml
+      hash: md5
+      md5: ecb07c611c3cf6628d69799f64233b17
+      size: 552
+    - path: features/float64/metadata.csv
+      hash: md5
+      md5: c3e13d6b8b7914b4e44bc359839a7a12
+      size: 187858
+    - path: features/float64/representations.npz
+      hash: md5
+      md5: 1a92c46438aa53fd22ccd3c4379bb848
+      size: 4535407
+    - path: src/common.py
+      hash: md5
+      md5: 47952defb8651ec3fdb045bb323cc57e
+      size: 2825
+    - path: src/convert_precision.py
+      hash: md5
+      md5: 689cdf17d9b0b621d746a520cec104cc
+      size: 1965
+    outs:
+    - path: features/float16
+      hash: md5
+      md5: 49b6091aa06f70b76b3b0a1d276603e8.dir
+      size: 2121315
+      nfiles: 2
+    - path: features/float32
+      hash: md5
+      md5: ea54ce1893bc7803e89ff3e4e374a89e.dir
+      size: 4064086
+      nfiles: 2
+    - path: features/int8
+      hash: md5
+      md5: a96e09461b0d5d11828b1f7c3f6e65a2.dir
+      size: 955952
+      nfiles: 2
+  compute_distances:
+    cmd: .venv/bin/python src/compute_distances.py --config config.yaml
+    deps:
+    - path: config.yaml
+      hash: md5
+      md5: ecb07c611c3cf6628d69799f64233b17
+      size: 552
+    - path: features/float16
+      hash: md5
+      md5: 49b6091aa06f70b76b3b0a1d276603e8.dir
+      size: 2121315
+      nfiles: 2
+    - path: features/float32
+      hash: md5
+      md5: ea54ce1893bc7803e89ff3e4e374a89e.dir
+      size: 4064086
+      nfiles: 2
+    - path: features/float64/metadata.csv
+      hash: md5
+      md5: c3e13d6b8b7914b4e44bc359839a7a12
+      size: 187858
+    - path: features/float64/representations.npz
+      hash: md5
+      md5: 1a92c46438aa53fd22ccd3c4379bb848
+      size: 4535407
+    - path: features/int8
+      hash: md5
+      md5: a96e09461b0d5d11828b1f7c3f6e65a2.dir
+      size: 955952
+      nfiles: 2
+    - path: src/common.py
+      hash: md5
+      md5: 47952defb8651ec3fdb045bb323cc57e
+      size: 2825
+    - path: src/compute_distances.py
+      hash: md5
+      md5: 14777f888817635ba3e29964322c9a6d
+      size: 4708
+    outs:
+    - path: results/distances
+      hash: md5
+      md5: fbb3fa82a0fb240485b319e91e201fed.dir
+      size: 77897045
+      nfiles: 13
+  make_plots:
+    cmd: .venv/bin/python src/make_plots.py --config config.yaml
+    deps:
+    - path: config.yaml
+      hash: md5
+      md5: ecb07c611c3cf6628d69799f64233b17
+      size: 552
+    - path: results/distances/summary.csv
+      hash: md5
+      md5: 443af3542811235b1cb55ec0ad6e3a95
+      size: 822
+    - path: src/common.py
+      hash: md5
+      md5: 47952defb8651ec3fdb045bb323cc57e
+      size: 2825
+    - path: src/make_plots.py
+      hash: md5
+      md5: f9d37c566d273047b4beef799d97b29e
+      size: 12383
+    outs:
+    - path: figures
+      hash: md5
+      md5: 3ecc530267669f1227362cd97eab7d88.dir
+      size: 23447
+      nfiles: 4
+    - path: reports/final_report.md
+      hash: md5
+      md5: 3224f8ea33ab96bd597523ffccec3c10
+      size: 2762

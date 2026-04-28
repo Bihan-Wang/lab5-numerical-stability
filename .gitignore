@@ -1,0 +1,14 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+
+# Raw corpus and generated heavy artifacts.
+data/raw/
+features/
+results/distances/*/distance_matrix.npy
+results/distances/*/pairs.csv
+
+# DVC local cache/state should stay local.
+.dvc/cache/
+.dvc/tmp/

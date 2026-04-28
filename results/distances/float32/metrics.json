@@ -1,0 +1,14 @@
+{
+  "precision": "float32",
+  "n_items": 1360,
+  "n_pairs": 76403,
+  "n_intra_pairs": 3395,
+  "n_inter_pairs": 73008,
+  "representation_size_mb": 3.6979570388793945,
+  "distance_time_seconds": 0.024885166436433792,
+  "mean_intra_distance": 0.21040429988852175,
+  "mean_inter_distance": 0.2685076813490034,
+  "inter_intra_ratio": 1.2761511123644644,
+  "mean_abs_error_vs_float64": 0.0,
+  "max_abs_error_vs_float64": 0.0
+}

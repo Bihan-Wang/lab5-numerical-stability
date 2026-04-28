@@ -1,0 +1,61 @@
+stages:
+  prepare_data:
+    cmd: .venv/bin/python src/prepare_data.py --config config.yaml
+    deps:
+      - src/prepare_data.py
+      - src/common.py
+      - config.yaml
+      - data/raw
+      - data/raw/metadata_RUFR.csv
+      - data/raw/audio/RUFRcorr.csv
+    outs:
+      - data/processed/manifest.csv
+
+  extract_features:
+    cmd: .venv/bin/python src/extract_features.py --config config.yaml
+    deps:
+      - src/extract_features.py
+      - src/common.py
+      - config.yaml
+      - data/processed/manifest.csv
+    outs:
+      - features/float64/representations.npz
+      - features/float64/metadata.csv
+
+  convert_precision:
+    cmd: .venv/bin/python src/convert_precision.py --config config.yaml
+    deps:
+      - src/convert_precision.py
+      - src/common.py
+      - config.yaml
+      - features/float64/representations.npz
+      - features/float64/metadata.csv
+    outs:
+      - features/float32
+      - features/float16
+      - features/int8
+
+  compute_distances:
+    cmd: .venv/bin/python src/compute_distances.py --config config.yaml
+    deps:
+      - src/compute_distances.py
+      - src/common.py
+      - config.yaml
+      - features/float64/representations.npz
+      - features/float64/metadata.csv
+      - features/float32
+      - features/float16
+      - features/int8
+    outs:
+      - results/distances
+
+  make_plots:
+    cmd: .venv/bin/python src/make_plots.py --config config.yaml
+    deps:
+      - src/make_plots.py
+      - src/common.py
+      - config.yaml
+      - results/distances/summary.csv
+    outs:
+      - figures
+      - reports/final_report.md

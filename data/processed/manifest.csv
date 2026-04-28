@@ -1,0 +1,1361 @@
+item_id,audio_path,speaker,l1,word,recording_id,segment_start,segment_end,transcript
+utt_00000,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp13.wav,AB,ru,tsarine,13,1.131366,1.730000,tsarine
+utt_00001,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp15.wav,AB,ru,tsarine,15,1.084102,1.660000,tsarine
+utt_00002,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp32.wav,AB,ru,tsarine,32,1.014389,1.610000,tsarine
+utt_00003,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp50.wav,AB,ru,tsarine,50,0.856408,1.440000,tsarine
+utt_00004,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp57.wav,AB,ru,tsarine,57,0.910000,1.550000,tsarine
+utt_00005,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp78.wav,AB,ru,tsarine,78,0.735106,1.320000,tsarine
+utt_00006,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp13.wav,AB2,ru,tsarine,13,1.554833,2.220000,tsarine
+utt_00007,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp15.wav,AB2,ru,tsarine,15,1.310000,1.920000,tsarine
+utt_00008,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp32.wav,AB2,ru,tsarine,32,1.384908,2.050000,tsarine
+utt_00009,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp50.wav,AB2,ru,tsarine,50,1.443490,2.020000,tsarine
+utt_00010,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp57.wav,AB2,ru,tsarine,57,1.468840,2.020000,tsarine
+utt_00011,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp78.wav,AB2,ru,tsarine,78,1.587245,2.140000,tsarine
+utt_00012,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp13.wav,AG,fr,tsarine,13,1.544478,2.060000,tsarine
+utt_00013,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp15.wav,AG,fr,tsarine,15,1.490537,2.010000,tsarine
+utt_00014,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp32.wav,AG,fr,tsarine,32,1.353736,1.860000,tsarine
+utt_00015,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp50.wav,AG,fr,tsarine,50,1.550000,2.050000,tsarine
+utt_00016,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp57.wav,AG,fr,tsarine,57,1.622031,2.130000,tsarine
+utt_00017,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp78.wav,AG,fr,tsarine,78,1.192907,1.660000,tsarine
+utt_00018,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp13.wav,AN,fr,tsarine,13,0.630740,1.056535,tsarine
+utt_00019,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp15.wav,AN,fr,tsarine,15,0.552392,0.930000,tsarine
+utt_00020,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp32.wav,AN,fr,tsarine,32,0.565805,0.940614,tsarine
+utt_00021,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp50.wav,AN,fr,tsarine,50,0.450000,0.900000,tsarine
+utt_00022,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp57.wav,AN,fr,tsarine,57,0.775854,1.210000,tsarine
+utt_00023,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp78.wav,AN,fr,tsarine,78,0.498800,0.970000,tsarine
+utt_00024,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp13.wav,AR,fr,tsarine,13,0.587072,1.070000,tsarine
+utt_00025,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp15.wav,AR,fr,tsarine,15,0.591048,1.090000,tsarine
+utt_00026,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp32.wav,AR,fr,tsarine,32,0.720000,1.270000,tsarine
+utt_00027,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp50.wav,AR,fr,tsarine,50,0.670514,1.150000,tsarine
+utt_00028,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp57.wav,AR,fr,tsarine,57,0.648202,1.130000,tsarine
+utt_00029,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp78.wav,AR,fr,tsarine,78,0.549344,1.010000,tsarine
+utt_00030,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp13.wav,CB,fr,tsarine,13,0.807686,1.295126,tsarine
+utt_00031,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp15.wav,CB,fr,tsarine,15,0.991229,1.490000,tsarine
+utt_00032,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp32.wav,CB,fr,tsarine,32,1.090000,1.600000,tsarine
+utt_00033,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp50.wav,CB,fr,tsarine,50,0.720000,1.390000,tsarine
+utt_00034,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp57.wav,CB,fr,tsarine,57,0.910000,1.490000,tsarine
+utt_00035,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp78.wav,CB,fr,tsarine,78,0.642007,1.190000,tsarine
+utt_00036,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp13.wav,DD,ru,tsarine,13,1.050000,1.760000,tsarine
+utt_00037,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp15.wav,DD,ru,tsarine,15,1.460000,2.070000,tsarine
+utt_00038,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp32.wav,DD,ru,tsarine,32,0.777851,1.450000,tsarine
+utt_00039,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp50.wav,DD,ru,tsarine,50,0.690000,1.300000,tsarine
+utt_00040,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp57.wav,DD,ru,tsarine,57,0.790000,1.390000,tsarine
+utt_00041,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp78.wav,DD,ru,tsarine,78,0.684942,1.360000,tsarine
+utt_00042,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp13.wav,KB,ru,tsarine,13,1.587269,2.240000,tsarine
+utt_00043,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp15.wav,KB,ru,tsarine,15,1.180000,1.817162,tsarine
+utt_00044,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp32.wav,KB,ru,tsarine,32,1.560000,2.240000,tsarine
+utt_00045,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp50.wav,KB,ru,tsarine,50,1.510000,2.170000,tsarine
+utt_00046,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp57.wav,KB,ru,tsarine,57,2.380000,3.030000,tsarine
+utt_00047,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp78.wav,KB,ru,tsarine,78,1.030000,1.750000,tsarine
+utt_00048,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp13.wav,KL,ru,tsarine,13,2.210000,2.780000,tsarine
+utt_00049,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp15.wav,KL,ru,tsarine,15,1.442331,1.860000,tsarine
+utt_00050,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp32.wav,KL,ru,tsarine,32,1.205030,1.670000,tsarine
+utt_00051,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp50.wav,KL,ru,tsarine,50,1.216257,1.689977,tsarine
+utt_00052,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp57.wav,KL,ru,tsarine,57,0.994444,1.430000,tsarine
+utt_00053,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp78.wav,KL,ru,tsarine,78,0.989339,1.380000,tsarine
+utt_00054,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp13.wav,KV,ru,tsarine,13,0.923384,1.710000,tsarine
+utt_00055,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp15.wav,KV,ru,tsarine,15,1.165930,1.890000,tsarine
+utt_00056,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp32.wav,KV,ru,tsarine,32,1.050000,1.570000,tsarine
+utt_00057,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp50.wav,KV,ru,tsarine,50,0.956356,1.600000,tsarine
+utt_00058,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp57.wav,KV,ru,tsarine,57,1.320000,1.850000,tsarine
+utt_00059,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp78.wav,KV,ru,tsarine,78,1.017522,1.640000,tsarine
+utt_00060,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp13.wav,MD,fr,tsarine,13,1.424754,1.960000,tsarine
+utt_00061,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp15.wav,MD,fr,tsarine,15,0.790000,1.300000,tsarine
+utt_00062,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp32.wav,MD,fr,tsarine,32,0.782623,1.210000,tsarine
+utt_00063,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp50.wav,MD,fr,tsarine,50,0.486559,1.033216,tsarine
+utt_00064,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp57.wav,MD,fr,tsarine,57,0.613729,1.160000,tsarine
+utt_00065,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp78.wav,MD,fr,tsarine,78,0.644810,1.030000,tsarine
+utt_00066,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp13.wav,MM,ru,tsarine,13,1.022653,1.690000,tsarine
+utt_00067,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp15.wav,MM,ru,tsarine,15,0.750853,1.368139,tsarine
+utt_00068,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp32.wav,MM,ru,tsarine,32,0.965224,1.670000,tsarine
+utt_00069,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp50.wav,MM,ru,tsarine,50,0.807300,1.603560,tsarine
+utt_00070,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp57.wav,MM,ru,tsarine,57,0.889250,1.690000,tsarine
+utt_00071,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp78.wav,MM,ru,tsarine,78,1.080000,1.850000,tsarine
+utt_00072,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp13.wav,RN,ru,tsarine,13,2.207611,2.980000,tsarine
+utt_00073,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp15.wav,RN,ru,tsarine,15,0.989795,1.690000,tsarine
+utt_00074,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp32.wav,RN,ru,tsarine,32,0.873720,1.590000,tsarine
+utt_00075,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp50.wav,RN,ru,tsarine,50,0.520134,1.120000,tsarine
+utt_00076,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp57.wav,RN,ru,tsarine,57,0.550366,1.300000,tsarine
+utt_00077,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp78.wav,RN,ru,tsarine,78,0.892325,1.610000,tsarine
+utt_00078,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp13.wav,SD,fr,tsarine,13,0.672456,1.260000,tsarine
+utt_00079,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp15.wav,SD,fr,tsarine,15,0.644700,1.130000,tsarine
+utt_00080,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp32.wav,SD,fr,tsarine,32,0.730172,1.318976,tsarine
+utt_00081,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp50.wav,SD,fr,tsarine,50,0.656787,1.220000,tsarine
+utt_00082,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp57.wav,SD,fr,tsarine,57,0.930812,1.531662,tsarine
+utt_00083,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp78.wav,SD,fr,tsarine,78,0.967609,1.541555,tsarine
+utt_00084,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp13.wav,SH,fr,tsarine,13,1.070000,1.470000,tsarine
+utt_00085,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp15.wav,SH,fr,tsarine,15,0.888496,1.320000,tsarine
+utt_00086,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp32.wav,SH,fr,tsarine,32,0.914044,1.350000,tsarine
+utt_00087,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp50.wav,SH,fr,tsarine,50,1.051799,1.470000,tsarine
+utt_00088,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp57.wav,SH,fr,tsarine,57,0.886938,1.250000,tsarine
+utt_00089,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp78.wav,SH,fr,tsarine,78,0.948651,1.360000,tsarine
+utt_00090,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp13.wav,SV,fr,tsarine,13,1.532645,2.040000,tsarine
+utt_00091,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp15.wav,SV,fr,tsarine,15,0.784861,1.280000,tsarine
+utt_00092,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp32.wav,SV,fr,tsarine,32,0.702713,1.210000,tsarine
+utt_00093,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp50.wav,SV,fr,tsarine,50,1.037491,1.580000,tsarine
+utt_00094,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp57.wav,SV,fr,tsarine,57,1.017705,1.513168,tsarine
+utt_00095,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp78.wav,SV,fr,tsarine,78,0.847989,1.330000,tsarine
+utt_00096,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp13.wav,UR,ru,tsarine,13,1.355838,1.870000,tsarine
+utt_00097,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp15.wav,UR,ru,tsarine,15,1.360000,1.860000,tsarine
+utt_00098,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp32.wav,UR,ru,tsarine,32,1.154220,1.620671,tsarine
+utt_00099,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp50.wav,UR,ru,tsarine,50,1.161596,1.615008,tsarine
+utt_00100,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp57.wav,UR,ru,tsarine,57,1.273315,1.750000,tsarine
+utt_00101,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp78.wav,UR,ru,tsarine,78,1.274287,1.760782,tsarine
+utt_00102,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp13.wav,UV,ru,tsarine,13,1.863363,2.520000,tsarine
+utt_00103,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp15.wav,UV,ru,tsarine,15,1.442104,2.060000,tsarine
+utt_00104,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp32.wav,UV,ru,tsarine,32,1.380000,1.953592,tsarine
+utt_00105,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp50.wav,UV,ru,tsarine,50,1.512076,2.106731,tsarine
+utt_00106,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp57.wav,UV,ru,tsarine,57,1.161426,1.690000,tsarine
+utt_00107,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp78.wav,UV,ru,tsarine,78,1.437258,2.122201,tsarine
+utt_00108,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp13.wav,YC,fr,tsarine,13,1.527464,2.140000,tsarine
+utt_00109,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp15.wav,YC,fr,tsarine,15,1.540000,2.180000,tsarine
+utt_00110,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp32.wav,YC,fr,tsarine,32,1.325449,1.920000,tsarine
+utt_00111,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp50.wav,YC,fr,tsarine,50,1.041008,1.650000,tsarine
+utt_00112,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp57.wav,YC,fr,tsarine,57,1.664134,2.250000,tsarine
+utt_00113,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp78.wav,YC,fr,tsarine,78,1.207056,1.760000,tsarine
+utt_00114,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp1.wav,AB,ru,j'en chie,1,1.620000,2.500000,j'en chie
+utt_00115,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp18.wav,AB,ru,j'en chie,18,1.130000,1.880000,j'en chie
+utt_00116,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp28.wav,AB,ru,j'en chie,28,1.030000,1.780000,j'en chie
+utt_00117,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp49.wav,AB,ru,j'en chie,49,0.937550,1.760000,j'en chie
+utt_00118,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp54.wav,AB,ru,j'en chie,54,0.890000,1.670000,j'en chie
+utt_00119,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp72.wav,AB,ru,j'en chie,72,0.640000,1.480000,j'en chie
+utt_00120,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp1.wav,AB2,ru,j'en chie,1,1.570000,2.530000,j'en chie
+utt_00121,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp18.wav,AB2,ru,j'en chie,18,2.040000,2.990000,j'en chie
+utt_00122,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp28.wav,AB2,ru,j'en chie,28,1.520000,2.200000,j'en chie
+utt_00123,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp49.wav,AB2,ru,j'en chie,49,1.710407,2.490000,j'en chie
+utt_00124,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp54.wav,AB2,ru,j'en chie,54,1.420000,2.080000,j'en chie
+utt_00125,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp72.wav,AB2,ru,j'en chie,72,1.133288,1.840000,j'en chie
+utt_00126,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp1.wav,AG,fr,j'en chie,1,3.370000,3.790000,j'en chie
+utt_00127,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp18.wav,AG,fr,j'en chie,18,1.541159,1.950000,j'en chie
+utt_00128,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp28.wav,AG,fr,j'en chie,28,1.611278,2.020000,j'en chie
+utt_00129,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp49.wav,AG,fr,j'en chie,49,1.600000,1.990000,j'en chie
+utt_00130,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp54.wav,AG,fr,j'en chie,54,1.945291,2.360000,j'en chie
+utt_00131,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp72.wav,AG,fr,j'en chie,72,1.320000,1.720000,j'en chie
+utt_00132,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp1.wav,AN,fr,j'en chie,1,1.112111,1.480000,j'en chie
+utt_00133,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp18.wav,AN,fr,j'en chie,18,0.620000,0.990254,j'en chie
+utt_00134,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp28.wav,AN,fr,j'en chie,28,0.680000,1.040000,j'en chie
+utt_00135,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp49.wav,AN,fr,j'en chie,49,0.610000,1.010000,j'en chie
+utt_00136,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp54.wav,AN,fr,j'en chie,54,0.490000,0.920000,j'en chie
+utt_00137,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp72.wav,AN,fr,j'en chie,72,0.550000,1.010000,j'en chie
+utt_00138,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp1.wav,AR,fr,j'en chie,1,0.800000,1.212348,j'en chie
+utt_00139,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp18.wav,AR,fr,j'en chie,18,0.820000,1.310000,j'en chie
+utt_00140,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp28.wav,AR,fr,j'en chie,28,0.640000,1.100000,j'en chie
+utt_00141,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp49.wav,AR,fr,j'en chie,49,0.720000,1.150000,j'en chie
+utt_00142,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp54.wav,AR,fr,j'en chie,54,0.727093,1.180000,j'en chie
+utt_00143,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp72.wav,AR,fr,j'en chie,72,0.590000,1.010000,j'en chie
+utt_00144,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp1.wav,CB,fr,j'en chie,1,0.910000,1.330000,j'en chie
+utt_00145,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp18.wav,CB,fr,j'en chie,18,0.950000,1.450000,j'en chie
+utt_00146,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp28.wav,CB,fr,j'en chie,28,0.960000,1.470000,j'en chie
+utt_00147,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp49.wav,CB,fr,j'en chie,49,0.850000,1.360000,j'en chie
+utt_00148,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp54.wav,CB,fr,j'en chie,54,0.800000,1.390000,j'en chie
+utt_00149,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp72.wav,CB,fr,j'en chie,72,0.780000,1.260000,j'en chie
+utt_00150,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp1.wav,DD,ru,j'en chie,1,0.870000,1.250000,j'en chie
+utt_00151,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp18.wav,DD,ru,j'en chie,18,1.040000,1.680000,j'en chie
+utt_00152,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp28.wav,DD,ru,j'en chie,28,0.920000,1.550000,j'en chie
+utt_00153,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp49.wav,DD,ru,j'en chie,49,0.759575,1.250000,j'en chie
+utt_00154,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp54.wav,DD,ru,j'en chie,54,0.640000,1.160000,j'en chie
+utt_00155,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp72.wav,DD,ru,j'en chie,72,0.456997,1.076191,j'en chie
+utt_00156,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp1.wav,KB,ru,j'en chie,1,1.820000,2.410000,j'en chie
+utt_00157,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp18.wav,KB,ru,j'en chie,18,1.540000,2.180000,j'en chie
+utt_00158,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp28.wav,KB,ru,j'en chie,28,1.144479,1.860000,j'en chie
+utt_00159,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp49.wav,KB,ru,j'en chie,49,2.280000,3.020000,j'en chie
+utt_00160,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp54.wav,KB,ru,j'en chie,54,1.940000,2.690000,j'en chie
+utt_00161,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp72.wav,KB,ru,j'en chie,72,1.250000,1.930000,j'en chie
+utt_00162,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp1.wav,KL,ru,j'en chie,1,1.210000,1.610000,j'en chie
+utt_00163,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp18.wav,KL,ru,j'en chie,18,1.440000,1.820000,j'en chie
+utt_00164,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp28.wav,KL,ru,j'en chie,28,1.240000,1.630000,j'en chie
+utt_00165,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp49.wav,KL,ru,j'en chie,49,1.400000,1.790000,j'en chie
+utt_00166,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp54.wav,KL,ru,j'en chie,54,1.100000,1.540000,j'en chie
+utt_00167,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp72.wav,KL,ru,j'en chie,72,1.450000,1.800000,j'en chie
+utt_00168,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp1.wav,KV,ru,j'en chie,1,1.710000,2.330000,j'en chie
+utt_00169,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp18.wav,KV,ru,j'en chie,18,1.160000,1.867864,j'en chie
+utt_00170,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp28.wav,KV,ru,j'en chie,28,1.255271,1.920000,j'en chie
+utt_00171,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp49.wav,KV,ru,j'en chie,49,1.193006,1.800000,j'en chie
+utt_00172,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp54.wav,KV,ru,j'en chie,54,0.920000,1.540000,j'en chie
+utt_00173,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp72.wav,KV,ru,j'en chie,72,0.980000,1.540000,j'en chie
+utt_00174,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp1.wav,MD,fr,j'en chie,1,1.092219,1.630000,j'en chie
+utt_00175,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp18.wav,MD,fr,j'en chie,18,0.460000,1.010000,j'en chie
+utt_00176,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp28.wav,MD,fr,j'en chie,28,0.530000,1.060000,j'en chie
+utt_00177,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp49.wav,MD,fr,j'en chie,49,0.710000,1.090000,j'en chie
+utt_00178,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp54.wav,MD,fr,j'en chie,54,0.600000,1.000000,j'en chie
+utt_00179,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp72.wav,MD,fr,j'en chie,72,0.522731,1.070000,j'en chie
+utt_00180,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp1.wav,MM,ru,j'en chie,1,1.570000,2.140000,j'en chie
+utt_00181,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp18.wav,MM,ru,j'en chie,18,0.840000,1.450000,j'en chie
+utt_00182,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp28.wav,MM,ru,j'en chie,28,0.750000,1.395201,j'en chie
+utt_00183,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp49.wav,MM,ru,j'en chie,49,0.980000,1.630000,j'en chie
+utt_00184,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp54.wav,MM,ru,j'en chie,54,0.879212,1.490000,j'en chie
+utt_00185,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp72.wav,MM,ru,j'en chie,72,0.750000,1.410000,j'en chie
+utt_00186,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp1.wav,RN,ru,j'en chie,1,1.270000,1.800099,j'en chie
+utt_00187,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp18.wav,RN,ru,j'en chie,18,0.840000,1.450000,j'en chie
+utt_00188,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp28.wav,RN,ru,j'en chie,28,0.730000,1.230000,j'en chie
+utt_00189,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp49.wav,RN,ru,j'en chie,49,1.305580,1.880000,j'en chie
+utt_00190,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp54.wav,RN,ru,j'en chie,54,0.490000,1.010000,j'en chie
+utt_00191,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp72.wav,RN,ru,j'en chie,72,0.720000,1.190000,j'en chie
+utt_00192,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp1.wav,SD,fr,j'en chie,1,0.520702,0.940000,j'en chie
+utt_00193,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp18.wav,SD,fr,j'en chie,18,0.580000,1.010000,j'en chie
+utt_00194,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp28.wav,SD,fr,j'en chie,28,0.600790,1.110000,j'en chie
+utt_00195,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp49.wav,SD,fr,j'en chie,49,0.800000,1.230000,j'en chie
+utt_00196,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp54.wav,SD,fr,j'en chie,54,0.910000,1.350000,j'en chie
+utt_00197,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp72.wav,SD,fr,j'en chie,72,0.952902,1.370000,j'en chie
+utt_00198,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp1.wav,SH,fr,j'en chie,1,1.630000,1.920000,j'en chie
+utt_00199,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp18.wav,SH,fr,j'en chie,18,1.050000,1.360279,j'en chie
+utt_00200,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp28.wav,SH,fr,j'en chie,28,1.040000,1.360000,j'en chie
+utt_00201,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp49.wav,SH,fr,j'en chie,49,1.166941,1.500000,j'en chie
+utt_00202,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp54.wav,SH,fr,j'en chie,54,1.042312,1.350000,j'en chie
+utt_00203,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp72.wav,SH,fr,j'en chie,72,0.911071,1.270000,j'en chie
+utt_00204,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp1.wav,SV,fr,j'en chie,1,1.600000,2.030000,j'en chie
+utt_00205,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp18.wav,SV,fr,j'en chie,18,0.860000,1.260000,j'en chie
+utt_00206,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp28.wav,SV,fr,j'en chie,28,1.190000,1.610000,j'en chie
+utt_00207,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp49.wav,SV,fr,j'en chie,49,1.030000,1.540000,j'en chie
+utt_00208,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp54.wav,SV,fr,j'en chie,54,1.600000,2.090000,j'en chie
+utt_00209,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp72.wav,SV,fr,j'en chie,72,0.635275,1.230000,j'en chie
+utt_00210,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp1.wav,UR,ru,j'en chie,1,1.750000,2.260000,j'en chie
+utt_00211,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp18.wav,UR,ru,j'en chie,18,1.590000,1.970000,j'en chie
+utt_00212,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp28.wav,UR,ru,j'en chie,28,1.380000,1.790200,j'en chie
+utt_00213,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp49.wav,UR,ru,j'en chie,49,1.220000,1.600000,j'en chie
+utt_00214,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp54.wav,UR,ru,j'en chie,54,1.220000,1.590000,j'en chie
+utt_00215,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp72.wav,UR,ru,j'en chie,72,1.090000,1.480000,j'en chie
+utt_00216,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp1.wav,UV,ru,j'en chie,1,1.410000,1.890000,j'en chie
+utt_00217,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp18.wav,UV,ru,j'en chie,18,1.390000,2.220000,j'en chie
+utt_00218,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp28.wav,UV,ru,j'en chie,28,1.590000,2.282610,j'en chie
+utt_00219,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp49.wav,UV,ru,j'en chie,49,1.910000,2.500000,j'en chie
+utt_00220,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp54.wav,UV,ru,j'en chie,54,1.380000,1.950000,j'en chie
+utt_00221,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp72.wav,UV,ru,j'en chie,72,1.328347,1.870000,j'en chie
+utt_00222,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp1.wav,YC,fr,j'en chie,1,2.375215,2.940000,j'en chie
+utt_00223,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp18.wav,YC,fr,j'en chie,18,1.200000,1.690000,j'en chie
+utt_00224,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp28.wav,YC,fr,j'en chie,28,1.470000,1.940000,j'en chie
+utt_00225,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp49.wav,YC,fr,j'en chie,49,1.150000,1.640000,j'en chie
+utt_00226,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp54.wav,YC,fr,j'en chie,54,1.030000,1.520000,j'en chie
+utt_00227,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp72.wav,YC,fr,j'en chie,72,1.280000,1.754826,j'en chie
+utt_00228,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp2.wav,AB,ru,sérieux,2,1.456612,2.200065,sérieux
+utt_00229,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp23.wav,AB,ru,sérieux,23,1.168251,1.840000,sérieux
+utt_00230,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp31.wav,AB,ru,sérieux,31,1.150000,1.820000,sérieux
+utt_00231,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp38.wav,AB,ru,sérieux,38,0.840000,1.430000,sérieux
+utt_00232,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp51.wav,AB,ru,sérieux,51,0.866098,1.460000,sérieux
+utt_00233,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp69.wav,AB,ru,sérieux,69,0.740000,1.370000,sérieux
+utt_00234,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp2.wav,AB2,ru,sérieux,2,1.030000,1.580000,sérieux
+utt_00235,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp23.wav,AB2,ru,sérieux,23,1.760000,2.290000,sérieux
+utt_00236,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp31.wav,AB2,ru,sérieux,31,1.550000,2.120000,sérieux
+utt_00237,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp38.wav,AB2,ru,sérieux,38,1.710000,2.341709,sérieux
+utt_00238,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp51.wav,AB2,ru,sérieux,51,1.710000,2.250000,sérieux
+utt_00239,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp69.wav,AB2,ru,sérieux,69,1.490000,2.010000,sérieux
+utt_00240,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp2.wav,AG,fr,sérieux,2,1.650000,2.120000,sérieux
+utt_00241,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp23.wav,AG,fr,sérieux,23,1.300000,1.770000,sérieux
+utt_00242,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp31.wav,AG,fr,sérieux,31,1.540000,2.030000,sérieux
+utt_00243,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp38.wav,AG,fr,sérieux,38,1.200000,1.590000,sérieux
+utt_00244,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp51.wav,AG,fr,sérieux,51,1.490000,2.044896,sérieux
+utt_00245,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp69.wav,AG,fr,sérieux,69,1.930000,2.420000,sérieux
+utt_00246,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp2.wav,AN,fr,sérieux,2,0.690000,1.050000,sérieux
+utt_00247,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp23.wav,AN,fr,sérieux,23,0.550000,0.890000,sérieux
+utt_00248,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp31.wav,AN,fr,sérieux,31,0.620000,0.990000,sérieux
+utt_00249,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp38.wav,AN,fr,sérieux,38,0.700000,1.090000,sérieux
+utt_00250,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp51.wav,AN,fr,sérieux,51,0.440000,0.860000,sérieux
+utt_00251,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp69.wav,AN,fr,sérieux,69,0.490000,0.920000,sérieux
+utt_00252,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp2.wav,AR,fr,sérieux,2,0.690000,1.200000,sérieux
+utt_00253,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp23.wav,AR,fr,sérieux,23,0.660000,1.130000,sérieux
+utt_00254,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp31.wav,AR,fr,sérieux,31,0.750000,1.220000,sérieux
+utt_00255,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp38.wav,AR,fr,sérieux,38,0.601023,1.010000,sérieux
+utt_00256,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp51.wav,AR,fr,sérieux,51,0.580000,1.020000,sérieux
+utt_00257,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp69.wav,AR,fr,sérieux,69,0.580000,1.030000,sérieux
+utt_00258,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp2.wav,CB,fr,sérieux,2,0.810000,1.180000,sérieux
+utt_00259,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp23.wav,CB,fr,sérieux,23,1.070000,1.630000,sérieux
+utt_00260,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp31.wav,CB,fr,sérieux,31,0.990000,1.460000,sérieux
+utt_00261,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp38.wav,CB,fr,sérieux,38,1.080000,1.580000,sérieux
+utt_00262,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp51.wav,CB,fr,sérieux,51,0.960000,1.540000,sérieux
+utt_00263,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp69.wav,CB,fr,sérieux,69,0.590000,1.100000,sérieux
+utt_00264,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp2.wav,DD,ru,sérieux,2,0.880000,1.290000,sérieux
+utt_00265,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp23.wav,DD,ru,sérieux,23,0.750000,1.350000,sérieux
+utt_00266,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp31.wav,DD,ru,sérieux,31,0.800000,1.330000,sérieux
+utt_00267,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp38.wav,DD,ru,sérieux,38,1.250000,1.860000,sérieux
+utt_00268,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp51.wav,DD,ru,sérieux,51,0.560000,1.090000,sérieux
+utt_00269,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp69.wav,DD,ru,sérieux,69,0.520000,1.150000,sérieux
+utt_00270,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp2.wav,KB,ru,sérieux,2,1.130000,1.689764,sérieux
+utt_00271,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp23.wav,KB,ru,sérieux,23,1.330000,2.030000,sérieux
+utt_00272,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp31.wav,KB,ru,sérieux,31,1.700000,2.390000,sérieux
+utt_00273,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp38.wav,KB,ru,sérieux,38,1.300000,1.910000,sérieux
+utt_00274,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp51.wav,KB,ru,sérieux,51,2.250000,2.970000,sérieux
+utt_00275,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp69.wav,KB,ru,sérieux,69,1.580000,2.300000,sérieux
+utt_00276,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp2.wav,KL,ru,sérieux,2,0.587543,1.020000,sérieux
+utt_00277,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp23.wav,KL,ru,sérieux,23,1.306866,1.710000,sérieux
+utt_00278,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp31.wav,KL,ru,sérieux,31,1.320000,1.750000,sérieux
+utt_00279,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp38.wav,KL,ru,sérieux,38,1.460000,1.910000,sérieux
+utt_00280,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp51.wav,KL,ru,sérieux,51,1.090000,1.530000,sérieux
+utt_00281,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp69.wav,KL,ru,sérieux,69,1.049834,1.460000,sérieux
+utt_00282,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp2.wav,KV,ru,sérieux,2,1.120000,1.760000,sérieux
+utt_00283,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp23.wav,KV,ru,sérieux,23,0.960000,1.630000,sérieux
+utt_00284,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp31.wav,KV,ru,sérieux,31,0.890000,1.550000,sérieux
+utt_00285,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp38.wav,KV,ru,sérieux,38,1.230000,1.800000,sérieux
+utt_00286,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp51.wav,KV,ru,sérieux,51,1.000000,1.630000,sérieux
+utt_00287,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp69.wav,KV,ru,sérieux,69,1.080000,1.620000,sérieux
+utt_00288,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp2.wav,MD,fr,sérieux,2,0.490000,0.920000,sérieux
+utt_00289,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp23.wav,MD,fr,sérieux,23,0.620000,1.060000,sérieux
+utt_00290,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp31.wav,MD,fr,sérieux,31,0.580000,1.040000,sérieux
+utt_00291,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp38.wav,MD,fr,sérieux,38,0.670000,1.060000,sérieux
+utt_00292,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp51.wav,MD,fr,sérieux,51,0.510000,0.958178,sérieux
+utt_00293,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp69.wav,MD,fr,sérieux,69,0.831757,1.210000,sérieux
+utt_00294,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp2.wav,MM,ru,sérieux,2,0.920000,1.450000,sérieux
+utt_00295,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp23.wav,MM,ru,sérieux,23,0.650000,1.220000,sérieux
+utt_00296,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp31.wav,MM,ru,sérieux,31,0.800000,1.440000,sérieux
+utt_00297,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp38.wav,MM,ru,sérieux,38,0.820000,1.410000,sérieux
+utt_00298,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp51.wav,MM,ru,sérieux,51,0.810000,1.410000,sérieux
+utt_00299,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp69.wav,MM,ru,sérieux,69,0.800000,1.520000,sérieux
+utt_00300,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp2.wav,RN,ru,sérieux,2,0.930000,1.470000,sérieux
+utt_00301,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp23.wav,RN,ru,sérieux,23,1.240000,1.838909,sérieux
+utt_00302,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp31.wav,RN,ru,sérieux,31,0.980000,1.590000,sérieux
+utt_00303,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp38.wav,RN,ru,sérieux,38,1.210000,1.740000,sérieux
+utt_00304,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp51.wav,RN,ru,sérieux,51,0.510000,1.040000,sérieux
+utt_00305,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp69.wav,RN,ru,sérieux,69,0.610000,1.170000,sérieux
+utt_00306,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp2.wav,SD,fr,sérieux,2,0.720000,1.160000,sérieux
+utt_00307,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp23.wav,SD,fr,sérieux,23,0.624696,1.160000,sérieux
+utt_00308,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp31.wav,SD,fr,sérieux,31,0.830000,1.290000,sérieux
+utt_00309,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp38.wav,SD,fr,sérieux,38,0.810000,1.250000,sérieux
+utt_00310,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp51.wav,SD,fr,sérieux,51,1.330000,1.690000,sérieux
+utt_00311,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp69.wav,SD,fr,sérieux,69,0.850612,1.320000,sérieux
+utt_00312,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp2.wav,SH,fr,sérieux,2,1.090000,1.450000,sérieux
+utt_00313,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp23.wav,SH,fr,sérieux,23,1.010000,1.340000,sérieux
+utt_00314,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp31.wav,SH,fr,sérieux,31,0.859058,1.210000,sérieux
+utt_00315,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp38.wav,SH,fr,sérieux,38,1.170000,1.510000,sérieux
+utt_00316,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp51.wav,SH,fr,sérieux,51,0.970000,1.340000,sérieux
+utt_00317,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp69.wav,SH,fr,sérieux,69,0.950000,1.320000,sérieux
+utt_00318,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp2.wav,SV,fr,sérieux,2,0.717771,1.118321,sérieux
+utt_00319,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp23.wav,SV,fr,sérieux,23,0.796791,1.200000,sérieux
+utt_00320,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp31.wav,SV,fr,sérieux,31,0.929889,1.391636,sérieux
+utt_00321,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp38.wav,SV,fr,sérieux,38,0.720000,1.140000,sérieux
+utt_00322,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp51.wav,SV,fr,sérieux,51,1.035275,1.491885,sérieux
+utt_00323,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp69.wav,SV,fr,sérieux,69,1.070000,1.510000,sérieux
+utt_00324,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp2.wav,UR,ru,sérieux,2,0.869315,1.330000,sérieux
+utt_00325,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp23.wav,UR,ru,sérieux,23,1.190000,1.570000,sérieux
+utt_00326,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp31.wav,UR,ru,sérieux,31,1.070000,1.491885,sérieux
+utt_00327,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp38.wav,UR,ru,sérieux,38,1.330000,1.760000,sérieux
+utt_00328,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp51.wav,UR,ru,sérieux,51,1.078596,1.503349,sérieux
+utt_00329,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp69.wav,UR,ru,sérieux,69,1.184247,1.640000,sérieux
+utt_00330,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp2.wav,UV,ru,sérieux,2,1.230000,1.774771,sérieux
+utt_00331,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp23.wav,UV,ru,sérieux,23,1.300000,1.970000,sérieux
+utt_00332,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp31.wav,UV,ru,sérieux,31,1.580000,2.170000,sérieux
+utt_00333,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp38.wav,UV,ru,sérieux,38,1.745471,2.417735,sérieux
+utt_00334,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp51.wav,UV,ru,sérieux,51,1.590000,2.125023,sérieux
+utt_00335,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp69.wav,UV,ru,sérieux,69,1.290000,2.170000,sérieux
+utt_00336,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp2.wav,YC,fr,sérieux,2,1.532248,2.010000,sérieux
+utt_00337,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp23.wav,YC,fr,sérieux,23,1.407337,1.889905,sérieux
+utt_00338,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp31.wav,YC,fr,sérieux,31,1.222545,1.720000,sérieux
+utt_00339,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp38.wav,YC,fr,sérieux,38,1.069346,1.540000,sérieux
+utt_00340,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp51.wav,YC,fr,sérieux,51,1.119639,1.600000,sérieux
+utt_00341,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp69.wav,YC,fr,sérieux,69,0.800000,1.290000,sérieux
+utt_00342,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp3.wav,AB,ru,cache cache,3,1.420000,2.390000,cache cache
+utt_00343,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp14.wav,AB,ru,cache cache,14,1.040000,1.930000,cache cache
+utt_00344,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp26.wav,AB,ru,cache cache,26,1.180000,1.990000,cache cache
+utt_00345,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp41.wav,AB,ru,cache cache,41,0.720000,1.600000,cache cache
+utt_00346,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp58.wav,AB,ru,cache cache,58,0.951143,1.780000,cache cache
+utt_00347,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp67.wav,AB,ru,cache cache,67,0.600000,1.410000,cache cache
+utt_00348,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp3.wav,AB2,ru,cache cache,3,1.175995,1.920000,cache cache
+utt_00349,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp14.wav,AB2,ru,cache cache,14,1.377251,2.150000,cache cache
+utt_00350,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp26.wav,AB2,ru,cache cache,26,1.574803,2.320000,cache cache
+utt_00351,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp41.wav,AB2,ru,cache cache,41,1.250000,1.990000,cache cache
+utt_00352,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp58.wav,AB2,ru,cache cache,58,1.210000,1.920000,cache cache
+utt_00353,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp67.wav,AB2,ru,cache cache,67,1.500000,2.290000,cache cache
+utt_00354,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp3.wav,AG,fr,cache cache,3,1.830000,2.360000,cache cache
+utt_00355,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp14.wav,AG,fr,cache cache,14,1.560000,2.090000,cache cache
+utt_00356,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp26.wav,AG,fr,cache cache,26,1.640000,2.140000,cache cache
+utt_00357,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp41.wav,AG,fr,cache cache,41,1.350000,1.890000,cache cache
+utt_00358,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp58.wav,AG,fr,cache cache,58,1.670000,2.250000,cache cache
+utt_00359,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp67.wav,AG,fr,cache cache,67,1.350000,1.930000,cache cache
+utt_00360,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp3.wav,AN,fr,cache cache,3,0.690000,1.140000,cache cache
+utt_00361,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp14.wav,AN,fr,cache cache,14,0.550000,1.000000,cache cache
+utt_00362,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp26.wav,AN,fr,cache cache,26,0.500000,0.940000,cache cache
+utt_00363,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp41.wav,AN,fr,cache cache,41,0.580000,1.030000,cache cache
+utt_00364,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp58.wav,AN,fr,cache cache,58,0.670000,1.140000,cache cache
+utt_00365,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp67.wav,AN,fr,cache cache,67,0.560000,1.060000,cache cache
+utt_00366,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp3.wav,AR,fr,cache cache,3,0.780000,1.460000,cache cache
+utt_00367,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp14.wav,AR,fr,cache cache,14,0.750000,1.270000,cache cache
+utt_00368,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp26.wav,AR,fr,cache cache,26,0.620000,1.150000,cache cache
+utt_00369,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp41.wav,AR,fr,cache cache,41,0.520000,1.030000,cache cache
+utt_00370,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp58.wav,AR,fr,cache cache,58,0.700000,1.240000,cache cache
+utt_00371,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp67.wav,AR,fr,cache cache,67,0.580000,1.100000,cache cache
+utt_00372,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp3.wav,CB,fr,cache cache,3,0.860000,1.340000,cache cache
+utt_00373,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp14.wav,CB,fr,cache cache,14,0.810000,1.310000,cache cache
+utt_00374,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp26.wav,CB,fr,cache cache,26,0.770000,1.310000,cache cache
+utt_00375,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp41.wav,CB,fr,cache cache,41,0.780000,1.430000,cache cache
+utt_00376,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp58.wav,CB,fr,cache cache,58,0.820000,1.600000,cache cache
+utt_00377,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp67.wav,CB,fr,cache cache,67,0.720000,1.400000,cache cache
+utt_00378,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp3.wav,DD,ru,cache cache,3,0.610000,1.300000,cache cache
+utt_00379,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp14.wav,DD,ru,cache cache,14,1.070000,1.780000,cache cache
+utt_00380,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp26.wav,DD,ru,cache cache,26,0.970000,1.870000,cache cache
+utt_00381,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp41.wav,DD,ru,cache cache,41,0.640000,1.403114,cache cache
+utt_00382,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp58.wav,DD,ru,cache cache,58,0.640000,1.460000,cache cache
+utt_00383,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp67.wav,DD,ru,cache cache,67,0.500000,1.390000,cache cache
+utt_00384,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp3.wav,KB,ru,cache cache,3,1.160000,1.870000,cache cache
+utt_00385,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp14.wav,KB,ru,cache cache,14,1.370000,1.970000,cache cache
+utt_00386,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp26.wav,KB,ru,cache cache,26,1.440000,2.210000,cache cache
+utt_00387,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp41.wav,KB,ru,cache cache,41,1.630000,2.470000,cache cache
+utt_00388,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp58.wav,KB,ru,cache cache,58,1.250000,2.150000,cache cache
+utt_00389,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp67.wav,KB,ru,cache cache,67,1.490000,2.320000,cache cache
+utt_00390,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp3.wav,KL,ru,cache cache,3,0.910000,1.400000,cache cache
+utt_00391,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp14.wav,KL,ru,cache cache,14,1.310000,1.730000,cache cache
+utt_00392,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp26.wav,KL,ru,cache cache,26,1.330000,1.810000,cache cache
+utt_00393,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp41.wav,KL,ru,cache cache,41,1.250000,1.700000,cache cache
+utt_00394,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp58.wav,KL,ru,cache cache,58,1.120000,1.590000,cache cache
+utt_00395,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp67.wav,KL,ru,cache cache,67,1.220000,1.670000,cache cache
+utt_00396,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp3.wav,MD,fr,cache cache,3,0.470000,0.940000,cache cache
+utt_00397,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp14.wav,MD,fr,cache cache,14,0.550000,1.120000,cache cache
+utt_00398,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp26.wav,MD,fr,cache cache,26,0.440000,0.870000,cache cache
+utt_00399,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp41.wav,MD,fr,cache cache,41,0.600000,1.010000,cache cache
+utt_00400,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp58.wav,MD,fr,cache cache,58,1.000000,1.460000,cache cache
+utt_00401,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp67.wav,MD,fr,cache cache,67,0.470000,0.920000,cache cache
+utt_00402,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp3.wav,MM,ru,cache cache,3,0.800000,1.420000,cache cache
+utt_00403,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp14.wav,MM,ru,cache cache,14,0.810000,1.450000,cache cache
+utt_00404,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp26.wav,MM,ru,cache cache,26,0.890000,1.690000,cache cache
+utt_00405,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp41.wav,MM,ru,cache cache,41,0.870000,1.660000,cache cache
+utt_00406,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp58.wav,MM,ru,cache cache,58,0.870000,1.649175,cache cache
+utt_00407,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp67.wav,MM,ru,cache cache,67,0.760000,1.560000,cache cache
+utt_00408,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp3.wav,RN,ru,cache cache,3,0.830000,1.520000,cache cache
+utt_00409,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp14.wav,RN,ru,cache cache,14,1.880000,2.550000,cache cache
+utt_00410,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp26.wav,RN,ru,cache cache,26,1.220000,1.820000,cache cache
+utt_00411,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp41.wav,RN,ru,cache cache,41,0.650000,1.310000,cache cache
+utt_00412,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp58.wav,RN,ru,cache cache,58,0.560000,1.360000,cache cache
+utt_00413,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp67.wav,RN,ru,cache cache,67,1.080000,1.730000,cache cache
+utt_00414,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp3.wav,SD,fr,cache cache,3,0.550000,0.990000,cache cache
+utt_00415,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp14.wav,SD,fr,cache cache,14,0.720000,1.220000,cache cache
+utt_00416,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp26.wav,SD,fr,cache cache,26,0.700000,1.340000,cache cache
+utt_00417,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp41.wav,SD,fr,cache cache,41,0.690000,1.190000,cache cache
+utt_00418,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp58.wav,SD,fr,cache cache,58,0.900000,1.420000,cache cache
+utt_00419,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp67.wav,SD,fr,cache cache,67,0.900000,1.380000,cache cache
+utt_00420,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp3.wav,SH,fr,cache cache,3,1.050000,1.430000,cache cache
+utt_00421,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp14.wav,SH,fr,cache cache,14,1.100000,1.490000,cache cache
+utt_00422,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp26.wav,SH,fr,cache cache,26,0.960000,1.380000,cache cache
+utt_00423,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp41.wav,SH,fr,cache cache,41,0.930000,1.310000,cache cache
+utt_00424,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp58.wav,SH,fr,cache cache,58,0.720000,1.100000,cache cache
+utt_00425,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp67.wav,SH,fr,cache cache,67,1.020000,1.440000,cache cache
+utt_00426,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp3.wav,SV,fr,cache cache,3,1.040000,1.550000,cache cache
+utt_00427,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp14.wav,SV,fr,cache cache,14,0.760000,1.280000,cache cache
+utt_00428,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp26.wav,SV,fr,cache cache,26,0.757610,1.230000,cache cache
+utt_00429,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp41.wav,SV,fr,cache cache,41,0.620000,1.150000,cache cache
+utt_00430,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp58.wav,SV,fr,cache cache,58,0.959461,1.500000,cache cache
+utt_00431,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp67.wav,SV,fr,cache cache,67,0.920000,1.420000,cache cache
+utt_00432,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp3.wav,UR,ru,cache cache,3,1.930000,2.580000,cache cache
+utt_00433,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp14.wav,UR,ru,cache cache,14,1.230000,1.660000,cache cache
+utt_00434,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp26.wav,UR,ru,cache cache,26,1.080000,1.530000,cache cache
+utt_00435,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp41.wav,UR,ru,cache cache,41,1.230000,1.700000,cache cache
+utt_00436,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp58.wav,UR,ru,cache cache,58,1.280000,1.710000,cache cache
+utt_00437,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp67.wav,UR,ru,cache cache,67,1.340000,1.770000,cache cache
+utt_00438,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp3.wav,UV,ru,cache cache,3,2.080000,2.970000,cache cache
+utt_00439,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp14.wav,UV,ru,cache cache,14,1.450000,2.290000,cache cache
+utt_00440,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp26.wav,UV,ru,cache cache,26,1.700000,2.400000,cache cache
+utt_00441,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp41.wav,UV,ru,cache cache,41,1.840000,2.620000,cache cache
+utt_00442,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp58.wav,UV,ru,cache cache,58,1.478463,2.150000,cache cache
+utt_00443,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp67.wav,UV,ru,cache cache,67,1.307181,2.050000,cache cache
+utt_00444,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp3.wav,YC,fr,cache cache,3,1.560000,2.210000,cache cache
+utt_00445,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp14.wav,YC,fr,cache cache,14,1.490000,2.210000,cache cache
+utt_00446,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp26.wav,YC,fr,cache cache,26,1.250000,1.890000,cache cache
+utt_00447,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp41.wav,YC,fr,cache cache,41,1.300000,1.890000,cache cache
+utt_00448,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp58.wav,YC,fr,cache cache,58,1.130000,1.700000,cache cache
+utt_00449,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp67.wav,YC,fr,cache cache,67,0.900000,1.470000,cache cache
+utt_00450,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp4.wav,AB,ru,hier,4,1.420000,2.070000,hier
+utt_00451,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp21.wav,AB,ru,hier,21,1.097874,1.590000,hier
+utt_00452,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp30.wav,AB,ru,hier,30,1.060000,1.590000,hier
+utt_00453,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp43.wav,AB,ru,hier,43,0.970000,1.470000,hier
+utt_00454,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp63.wav,AB,ru,hier,63,0.951794,1.430000,hier
+utt_00455,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp76.wav,AB,ru,hier,76,0.920697,1.400000,hier
+utt_00456,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp4.wav,AB2,ru,hier,4,1.659434,2.180000,hier
+utt_00457,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp21.wav,AB2,ru,hier,21,1.370000,1.790000,hier
+utt_00458,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp30.wav,AB2,ru,hier,30,1.300000,1.840000,hier
+utt_00459,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp43.wav,AB2,ru,hier,43,1.700000,2.270000,hier
+utt_00460,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp63.wav,AB2,ru,hier,63,1.510000,2.030000,hier
+utt_00461,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp76.wav,AB2,ru,hier,76,1.160000,1.610000,hier
+utt_00462,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp4.wav,AG,fr,hier,4,2.020000,2.400000,hier
+utt_00463,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp21.wav,AG,fr,hier,21,1.400000,1.750000,hier
+utt_00464,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp30.wav,AG,fr,hier,30,1.690000,2.030000,hier
+utt_00465,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp43.wav,AG,fr,hier,43,1.080000,1.400000,hier
+utt_00466,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp63.wav,AG,fr,hier,63,1.810000,2.130000,hier
+utt_00467,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp76.wav,AG,fr,hier,76,1.510000,1.860000,hier
+utt_00468,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp4.wav,AN,fr,hier,4,0.620000,0.995892,hier
+utt_00469,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp21.wav,AN,fr,hier,21,0.530000,0.940000,hier
+utt_00470,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp30.wav,AN,fr,hier,30,0.670000,1.030000,hier
+utt_00471,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp43.wav,AN,fr,hier,43,0.760748,1.070000,hier
+utt_00472,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp63.wav,AN,fr,hier,63,0.530000,0.930000,hier
+utt_00473,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp76.wav,AN,fr,hier,76,0.560000,0.970000,hier
+utt_00474,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp4.wav,AR,fr,hier,4,0.900000,1.370000,hier
+utt_00475,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp21.wav,AR,fr,hier,21,0.710000,1.090000,hier
+utt_00476,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp30.wav,AR,fr,hier,30,0.790000,1.160000,hier
+utt_00477,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp43.wav,AR,fr,hier,43,0.530000,0.920000,hier
+utt_00478,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp63.wav,AR,fr,hier,63,0.840000,1.200000,hier
+utt_00479,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp76.wav,AR,fr,hier,76,0.580000,0.950000,hier
+utt_00480,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp4.wav,CB,fr,hier,4,0.800000,1.160000,hier
+utt_00481,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp21.wav,CB,fr,hier,21,0.900000,1.280000,hier
+utt_00482,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp30.wav,CB,fr,hier,30,0.940000,1.410000,hier
+utt_00483,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp43.wav,CB,fr,hier,43,0.850000,1.250000,hier
+utt_00484,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp63.wav,CB,fr,hier,63,0.820000,1.310000,hier
+utt_00485,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp76.wav,CB,fr,hier,76,0.880000,1.310000,hier
+utt_00486,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp4.wav,DD,ru,hier,4,1.920000,2.390000,hier
+utt_00487,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp21.wav,DD,ru,hier,21,0.710000,1.290000,hier
+utt_00488,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp30.wav,DD,ru,hier,30,1.360000,1.930000,hier
+utt_00489,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp43.wav,DD,ru,hier,43,0.656700,1.180000,hier
+utt_00490,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp63.wav,DD,ru,hier,63,0.490000,1.020000,hier
+utt_00491,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp76.wav,DD,ru,hier,76,0.500000,1.080000,hier
+utt_00492,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp4.wav,KB,ru,hier,4,1.470581,2.000000,hier
+utt_00493,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp21.wav,KB,ru,hier,21,1.449418,2.050000,hier
+utt_00494,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp30.wav,KB,ru,hier,30,1.810000,2.310000,hier
+utt_00495,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp43.wav,KB,ru,hier,43,1.680000,2.230000,hier
+utt_00496,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp63.wav,KB,ru,hier,63,1.890000,2.420000,hier
+utt_00497,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp76.wav,KB,ru,hier,76,1.500000,2.060000,hier
+utt_00498,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp4.wav,KL,ru,hier,4,1.280000,1.540000,hier
+utt_00499,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp21.wav,KL,ru,hier,21,1.300000,1.550000,hier
+utt_00500,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp30.wav,KL,ru,hier,30,1.270000,1.520000,hier
+utt_00501,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp43.wav,KL,ru,hier,43,1.300000,1.560000,hier
+utt_00502,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp63.wav,KL,ru,hier,63,1.140000,1.420000,hier
+utt_00503,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp76.wav,KL,ru,hier,76,1.120000,1.390000,hier
+utt_00504,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp4.wav,KV,ru,hier,4,1.240899,1.790000,hier
+utt_00505,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp21.wav,KV,ru,hier,21,1.050000,1.610000,hier
+utt_00506,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp30.wav,KV,ru,hier,30,0.960000,1.441429,hier
+utt_00507,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp43.wav,KV,ru,hier,43,0.840000,1.320000,hier
+utt_00508,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp63.wav,KV,ru,hier,63,0.690000,1.180000,hier
+utt_00509,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp76.wav,KV,ru,hier,76,0.895050,1.380000,hier
+utt_00510,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp4.wav,MD,fr,hier,4,0.350000,0.730000,hier
+utt_00511,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp21.wav,MD,fr,hier,21,1.227757,1.590000,hier
+utt_00512,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp30.wav,MD,fr,hier,30,0.840000,1.170000,hier
+utt_00513,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp43.wav,MD,fr,hier,43,0.930000,1.270000,hier
+utt_00514,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp63.wav,MD,fr,hier,63,0.550000,0.880000,hier
+utt_00515,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp76.wav,MD,fr,hier,76,0.790000,1.210000,hier
+utt_00516,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp4.wav,MM,ru,hier,4,0.730000,1.230000,hier
+utt_00517,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp21.wav,MM,ru,hier,21,0.847541,1.420000,hier
+utt_00518,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp30.wav,MM,ru,hier,30,1.050000,1.560000,hier
+utt_00519,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp43.wav,MM,ru,hier,43,1.039296,1.664565,hier
+utt_00520,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp63.wav,MM,ru,hier,63,1.100000,1.600000,hier
+utt_00521,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp76.wav,MM,ru,hier,76,0.886311,1.420000,hier
+utt_00522,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp4.wav,RN,ru,hier,4,0.836216,1.300000,hier
+utt_00523,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp21.wav,RN,ru,hier,21,0.861544,1.270000,hier
+utt_00524,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp30.wav,RN,ru,hier,30,0.747257,1.180000,hier
+utt_00525,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp43.wav,RN,ru,hier,43,1.641037,2.040000,hier
+utt_00526,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp63.wav,RN,ru,hier,63,0.611874,1.030000,hier
+utt_00527,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp76.wav,RN,ru,hier,76,1.039296,1.490000,hier
+utt_00528,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp4.wav,SD,fr,hier,4,0.641180,1.010000,hier
+utt_00529,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp21.wav,SD,fr,hier,21,0.799058,1.240000,hier
+utt_00530,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp30.wav,SD,fr,hier,30,1.090000,1.540000,hier
+utt_00531,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp43.wav,SD,fr,hier,43,0.806821,1.190000,hier
+utt_00532,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp63.wav,SD,fr,hier,63,0.843278,1.262165,hier
+utt_00533,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp76.wav,SD,fr,hier,76,1.138076,1.530000,hier
+utt_00534,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp4.wav,SH,fr,hier,4,1.090000,1.350000,hier
+utt_00535,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp21.wav,SH,fr,hier,21,1.049470,1.320000,hier
+utt_00536,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp30.wav,SH,fr,hier,30,0.991352,1.300252,hier
+utt_00537,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp43.wav,SH,fr,hier,43,1.121613,1.380000,hier
+utt_00538,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp63.wav,SH,fr,hier,63,1.110000,1.370000,hier
+utt_00539,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp76.wav,SH,fr,hier,76,0.968746,1.270000,hier
+utt_00540,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp4.wav,SV,fr,hier,4,1.275175,1.680000,hier
+utt_00541,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp21.wav,SV,fr,hier,21,1.087065,1.500000,hier
+utt_00542,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp30.wav,SV,fr,hier,30,1.062907,1.500000,hier
+utt_00543,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp43.wav,SV,fr,hier,43,1.156332,1.540000,hier
+utt_00544,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp63.wav,SV,fr,hier,63,1.206559,1.610000,hier
+utt_00545,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp76.wav,SV,fr,hier,76,0.920000,1.330000,hier
+utt_00546,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp4.wav,UR,ru,hier,4,1.241402,1.720000,hier
+utt_00547,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp21.wav,UR,ru,hier,21,1.218431,1.580000,hier
+utt_00548,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp30.wav,UR,ru,hier,30,1.144399,1.470000,hier
+utt_00549,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp43.wav,UR,ru,hier,43,1.130419,1.460000,hier
+utt_00550,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp63.wav,UR,ru,hier,63,1.071852,1.360000,hier
+utt_00551,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp76.wav,UR,ru,hier,76,1.110281,1.440000,hier
+utt_00552,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp4.wav,UV,ru,hier,4,1.830000,2.481785,hier
+utt_00553,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp21.wav,UV,ru,hier,21,1.430000,1.920376,hier
+utt_00554,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp30.wav,UV,ru,hier,30,1.320000,1.830000,hier
+utt_00555,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp43.wav,UV,ru,hier,43,1.860508,2.228360,hier
+utt_00556,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp63.wav,UV,ru,hier,63,1.276931,1.790000,hier
+utt_00557,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp76.wav,UV,ru,hier,76,1.656444,2.051929,hier
+utt_00558,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp4.wav,YC,fr,hier,4,1.080000,1.630000,hier
+utt_00559,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp21.wav,YC,fr,hier,21,1.199684,1.610000,hier
+utt_00560,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp30.wav,YC,fr,hier,30,1.331088,1.860000,hier
+utt_00561,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp43.wav,YC,fr,hier,43,1.010000,1.470000,hier
+utt_00562,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp63.wav,YC,fr,hier,63,1.500000,1.950000,hier
+utt_00563,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp76.wav,YC,fr,hier,76,1.048290,1.480000,hier
+utt_00564,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp5.wav,AB,ru,divan,5,1.536905,2.020000,divan
+utt_00565,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp20.wav,AB,ru,divan,20,1.138552,1.682099,divan
+utt_00566,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp29.wav,AB,ru,divan,29,0.977064,1.520000,divan
+utt_00567,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp45.wav,AB,ru,divan,45,0.780000,1.280000,divan
+utt_00568,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp52.wav,AB,ru,divan,52,0.748532,1.260000,divan
+utt_00569,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp68.wav,AB,ru,divan,68,0.711709,1.240000,divan
+utt_00570,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp5.wav,AB2,ru,divan,5,1.190000,1.750000,divan
+utt_00571,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp20.wav,AB2,ru,divan,20,1.440000,1.920000,divan
+utt_00572,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp29.wav,AB2,ru,divan,29,1.470381,2.010000,divan
+utt_00573,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp45.wav,AB2,ru,divan,45,1.584961,2.050000,divan
+utt_00574,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp52.wav,AB2,ru,divan,52,1.540000,1.990000,divan
+utt_00575,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp68.wav,AB2,ru,divan,68,1.410000,1.810000,divan
+utt_00576,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp5.wav,AG,fr,divan,5,1.580000,1.960000,divan
+utt_00577,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp20.wav,AG,fr,divan,20,1.050000,1.440000,divan
+utt_00578,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp29.wav,AG,fr,divan,29,1.330000,1.670000,divan
+utt_00579,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp45.wav,AG,fr,divan,45,1.610000,2.030000,divan
+utt_00580,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp52.wav,AG,fr,divan,52,2.070000,2.450000,divan
+utt_00581,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp68.wav,AG,fr,divan,68,1.670000,2.080000,divan
+utt_00582,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp5.wav,AN,fr,divan,5,0.691823,1.020000,divan
+utt_00583,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp20.wav,AN,fr,divan,20,0.710000,1.040000,divan
+utt_00584,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp29.wav,AN,fr,divan,29,0.650000,0.980000,divan
+utt_00585,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp45.wav,AN,fr,divan,45,0.652989,0.990000,divan
+utt_00586,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp52.wav,AN,fr,divan,52,0.580000,0.950000,divan
+utt_00587,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp68.wav,AN,fr,divan,68,0.460000,0.820000,divan
+utt_00588,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp5.wav,AR,fr,divan,5,0.770000,1.170000,divan
+utt_00589,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp20.wav,AR,fr,divan,20,0.660000,1.070000,divan
+utt_00590,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp29.wav,AR,fr,divan,29,0.680000,1.090000,divan
+utt_00591,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp45.wav,AR,fr,divan,45,0.510000,0.860000,divan
+utt_00592,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp52.wav,AR,fr,divan,52,0.660000,1.050000,divan
+utt_00593,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp68.wav,AR,fr,divan,68,0.530000,0.880000,divan
+utt_00594,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp5.wav,CB,fr,divan,5,0.840000,1.260000,divan
+utt_00595,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp20.wav,CB,fr,divan,20,0.933465,1.440000,divan
+utt_00596,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp29.wav,CB,fr,divan,29,0.810000,1.330000,divan
+utt_00597,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp45.wav,CB,fr,divan,45,0.730000,1.240000,divan
+utt_00598,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp52.wav,CB,fr,divan,52,0.880000,1.380000,divan
+utt_00599,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp68.wav,CB,fr,divan,68,0.620000,1.030000,divan
+utt_00600,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp5.wav,DD,ru,divan,5,0.970000,1.570000,divan
+utt_00601,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp20.wav,DD,ru,divan,20,0.830000,1.420000,divan
+utt_00602,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp29.wav,DD,ru,divan,29,0.970000,1.550000,divan
+utt_00603,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp45.wav,DD,ru,divan,45,0.650000,1.269888,divan
+utt_00604,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp52.wav,DD,ru,divan,52,0.700000,1.250000,divan
+utt_00605,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp68.wav,DD,ru,divan,68,1.760000,2.380000,divan
+utt_00606,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp5.wav,KB,ru,divan,5,1.510000,2.120652,divan
+utt_00607,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp20.wav,KB,ru,divan,20,1.210000,1.653957,divan
+utt_00608,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp29.wav,KB,ru,divan,29,1.285165,1.920000,divan
+utt_00609,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp45.wav,KB,ru,divan,45,1.460000,2.056853,divan
+utt_00610,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp52.wav,KB,ru,divan,52,1.620000,2.210000,divan
+utt_00611,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp68.wav,KB,ru,divan,68,1.430000,2.060000,divan
+utt_00612,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp5.wav,KL,ru,divan,5,0.440000,0.790000,divan
+utt_00613,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp20.wav,KL,ru,divan,20,1.220000,1.560000,divan
+utt_00614,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp29.wav,KL,ru,divan,29,1.220000,1.576381,divan
+utt_00615,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp45.wav,KL,ru,divan,45,1.260000,1.570000,divan
+utt_00616,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp52.wav,KL,ru,divan,52,1.180000,1.480000,divan
+utt_00617,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp68.wav,KL,ru,divan,68,1.100000,1.400000,divan
+utt_00618,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp5.wav,KV,ru,divan,5,1.100000,1.720000,divan
+utt_00619,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp20.wav,KV,ru,divan,20,0.970000,1.531818,divan
+utt_00620,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp29.wav,KV,ru,divan,29,0.830877,1.340000,divan
+utt_00621,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp45.wav,KV,ru,divan,45,0.840000,1.349021,divan
+utt_00622,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp52.wav,KV,ru,divan,52,1.190000,1.688441,divan
+utt_00623,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp68.wav,KV,ru,divan,68,0.890000,1.360000,divan
+utt_00624,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp5.wav,MD,fr,divan,5,0.730000,1.080000,divan
+utt_00625,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp20.wav,MD,fr,divan,20,0.580000,1.020000,divan
+utt_00626,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp29.wav,MD,fr,divan,29,0.670000,1.170000,divan
+utt_00627,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp45.wav,MD,fr,divan,45,0.670000,1.130000,divan
+utt_00628,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp52.wav,MD,fr,divan,52,0.580000,0.920000,divan
+utt_00629,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp68.wav,MD,fr,divan,68,0.870000,1.190000,divan
+utt_00630,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp5.wav,MM,ru,divan,5,0.730000,1.237530,divan
+utt_00631,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp20.wav,MM,ru,divan,20,0.840000,1.353901,divan
+utt_00632,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp29.wav,MM,ru,divan,29,0.880000,1.433215,divan
+utt_00633,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp45.wav,MM,ru,divan,45,0.820000,1.339436,divan
+utt_00634,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp52.wav,MM,ru,divan,52,0.770000,1.333380,divan
+utt_00635,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp68.wav,MM,ru,divan,68,0.819510,1.347743,divan
+utt_00636,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp5.wav,RN,ru,divan,5,1.150000,1.660000,divan
+utt_00637,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp20.wav,RN,ru,divan,20,1.400000,1.915177,divan
+utt_00638,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp29.wav,RN,ru,divan,29,0.780000,1.259663,divan
+utt_00639,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp45.wav,RN,ru,divan,45,1.440000,1.924844,divan
+utt_00640,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp52.wav,RN,ru,divan,52,0.599701,1.090000,divan
+utt_00641,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp68.wav,RN,ru,divan,68,0.910000,1.350000,divan
+utt_00642,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp5.wav,SD,fr,divan,5,0.580000,1.020000,divan
+utt_00643,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp20.wav,SD,fr,divan,20,0.740000,1.210000,divan
+utt_00644,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp29.wav,SD,fr,divan,29,0.890000,1.310000,divan
+utt_00645,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp45.wav,SD,fr,divan,45,0.590000,1.020020,divan
+utt_00646,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp52.wav,SD,fr,divan,52,0.850000,1.280000,divan
+utt_00647,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp68.wav,SD,fr,divan,68,0.790000,1.219692,divan
+utt_00648,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp5.wav,SH,fr,divan,5,0.940000,1.293739,divan
+utt_00649,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp20.wav,SH,fr,divan,20,1.090000,1.451150,divan
+utt_00650,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp29.wav,SH,fr,divan,29,0.830000,1.198414,divan
+utt_00651,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp45.wav,SH,fr,divan,45,0.990000,1.344521,divan
+utt_00652,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp52.wav,SH,fr,divan,52,0.850000,1.190000,divan
+utt_00653,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp68.wav,SH,fr,divan,68,0.660000,1.000000,divan
+utt_00654,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp5.wav,SV,fr,divan,5,1.090000,1.558253,divan
+utt_00655,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp20.wav,SV,fr,divan,20,0.980000,1.440568,divan
+utt_00656,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp29.wav,SV,fr,divan,29,1.270000,1.777060,divan
+utt_00657,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp45.wav,SV,fr,divan,45,1.050000,1.501355,divan
+utt_00658,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp52.wav,SV,fr,divan,52,1.110000,1.567145,divan
+utt_00659,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp68.wav,SV,fr,divan,68,1.070000,1.492766,divan
+utt_00660,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp5.wav,UR,ru,divan,5,1.330000,1.786460,divan
+utt_00661,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp20.wav,UR,ru,divan,20,1.138706,1.527299,divan
+utt_00662,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp29.wav,UR,ru,divan,29,1.360000,1.720000,divan
+utt_00663,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp45.wav,UR,ru,divan,45,1.090000,1.517268,divan
+utt_00664,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp52.wav,UR,ru,divan,52,1.050000,1.457412,divan
+utt_00665,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp68.wav,UR,ru,divan,68,1.134985,1.545713,divan
+utt_00666,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp5.wav,UV,ru,divan,5,2.040000,2.525990,divan
+utt_00667,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp20.wav,UV,ru,divan,20,1.150000,1.650915,divan
+utt_00668,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp29.wav,UV,ru,divan,29,1.410000,1.852777,divan
+utt_00669,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp45.wav,UV,ru,divan,45,1.830000,2.282752,divan
+utt_00670,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp52.wav,UV,ru,divan,52,1.720000,2.148969,divan
+utt_00671,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp68.wav,UV,ru,divan,68,1.280000,1.714714,divan
+utt_00672,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp5.wav,YC,fr,divan,5,1.100000,1.600193,divan
+utt_00673,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp20.wav,YC,fr,divan,20,1.310000,1.774692,divan
+utt_00674,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp29.wav,YC,fr,divan,29,1.470000,1.943526,divan
+utt_00675,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp45.wav,YC,fr,divan,45,1.080000,1.521835,divan
+utt_00676,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp52.wav,YC,fr,divan,52,1.249314,1.812104,divan
+utt_00677,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp68.wav,YC,fr,divan,68,1.030000,1.507822,divan
+utt_00678,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp6.wav,AB,ru,pour gabriel,6,1.270000,2.226074,pour gabriel
+utt_00679,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp22.wav,AB,ru,pour gabriel,22,1.190000,2.150000,pour gabriel
+utt_00680,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp33.wav,AB,ru,pour gabriel,33,1.110000,2.070000,pour gabriel
+utt_00681,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp48.wav,AB,ru,pour gabriel,48,0.940000,1.880000,pour gabriel
+utt_00682,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp60.wav,AB,ru,pour gabriel,60,1.130000,2.030000,pour gabriel
+utt_00683,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp75.wav,AB,ru,pour gabriel,75,0.870000,1.800000,pour gabriel
+utt_00684,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp6.wav,AB2,ru,pour gabriel,6,1.174796,2.240000,pour gabriel
+utt_00685,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp22.wav,AB2,ru,pour gabriel,22,1.760000,2.690000,pour gabriel
+utt_00686,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp33.wav,AB2,ru,pour gabriel,33,1.740000,2.610000,pour gabriel
+utt_00687,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp48.wav,AB2,ru,pour gabriel,48,1.214435,2.130000,pour gabriel
+utt_00688,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp60.wav,AB2,ru,pour gabriel,60,1.260000,2.270000,pour gabriel
+utt_00689,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp75.wav,AB2,ru,pour gabriel,75,1.328773,2.220000,pour gabriel
+utt_00690,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp6.wav,AG,fr,pour gabriel,6,1.870000,2.710000,pour gabriel
+utt_00691,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp22.wav,AG,fr,pour gabriel,22,1.886305,2.650000,pour gabriel
+utt_00692,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp33.wav,AG,fr,pour gabriel,33,1.120000,1.900000,pour gabriel
+utt_00693,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp48.wav,AG,fr,pour gabriel,48,1.570000,2.420000,pour gabriel
+utt_00694,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp60.wav,AG,fr,pour gabriel,60,1.130000,1.840000,pour gabriel
+utt_00695,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp75.wav,AG,fr,pour gabriel,75,1.410000,2.150000,pour gabriel
+utt_00696,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp6.wav,AN,fr,pour gabriel,6,0.620000,1.280000,pour gabriel
+utt_00697,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp22.wav,AN,fr,pour gabriel,22,0.540000,1.200000,pour gabriel
+utt_00698,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp33.wav,AN,fr,pour gabriel,33,0.670000,1.310000,pour gabriel
+utt_00699,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp48.wav,AN,fr,pour gabriel,48,0.550000,1.160000,pour gabriel
+utt_00700,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp60.wav,AN,fr,pour gabriel,60,0.550000,1.140000,pour gabriel
+utt_00701,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp75.wav,AN,fr,pour gabriel,75,0.630000,1.260000,pour gabriel
+utt_00702,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp6.wav,AR,fr,pour gabriel,6,0.780000,1.640000,pour gabriel
+utt_00703,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp22.wav,AR,fr,pour gabriel,22,0.530000,1.290000,pour gabriel
+utt_00704,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp33.wav,AR,fr,pour gabriel,33,0.647242,1.400000,pour gabriel
+utt_00705,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp48.wav,AR,fr,pour gabriel,48,0.620000,1.350000,pour gabriel
+utt_00706,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp60.wav,AR,fr,pour gabriel,60,0.630000,1.350000,pour gabriel
+utt_00707,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp75.wav,AR,fr,pour gabriel,75,0.670000,1.390000,pour gabriel
+utt_00708,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp6.wav,CB,fr,pour gabriel,6,0.830000,1.550000,pour gabriel
+utt_00709,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp22.wav,CB,fr,pour gabriel,22,0.940000,1.670000,pour gabriel
+utt_00710,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp33.wav,CB,fr,pour gabriel,33,0.960000,1.680000,pour gabriel
+utt_00711,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp48.wav,CB,fr,pour gabriel,48,0.730000,1.560000,pour gabriel
+utt_00712,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp60.wav,CB,fr,pour gabriel,60,0.830000,1.540000,pour gabriel
+utt_00713,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp75.wav,CB,fr,pour gabriel,75,0.870000,1.620000,pour gabriel
+utt_00714,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp6.wav,DD,ru,pour gabriel,6,1.130000,2.140000,pour gabriel
+utt_00715,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp22.wav,DD,ru,pour gabriel,22,1.100000,2.090000,pour gabriel
+utt_00716,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp33.wav,DD,ru,pour gabriel,33,0.810000,1.710000,pour gabriel
+utt_00717,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp48.wav,DD,ru,pour gabriel,48,0.670000,1.660000,pour gabriel
+utt_00718,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp60.wav,DD,ru,pour gabriel,60,0.760000,1.830000,pour gabriel
+utt_00719,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp75.wav,DD,ru,pour gabriel,75,0.920000,1.840000,pour gabriel
+utt_00720,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp6.wav,KB,ru,pour gabriel,6,1.760000,2.810000,pour gabriel
+utt_00721,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp22.wav,KB,ru,pour gabriel,22,1.430000,2.450000,pour gabriel
+utt_00722,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp33.wav,KB,ru,pour gabriel,33,1.368606,2.419333,pour gabriel
+utt_00723,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp48.wav,KB,ru,pour gabriel,48,2.040000,3.147247,pour gabriel
+utt_00724,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp60.wav,KB,ru,pour gabriel,60,2.020000,3.030000,pour gabriel
+utt_00725,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp75.wav,KB,ru,pour gabriel,75,1.040000,2.150000,pour gabriel
+utt_00726,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp6.wav,KL,ru,pour gabriel,6,1.674883,2.500000,pour gabriel
+utt_00727,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp22.wav,KL,ru,pour gabriel,22,1.300000,2.060000,pour gabriel
+utt_00728,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp33.wav,KL,ru,pour gabriel,33,1.290134,2.120000,pour gabriel
+utt_00729,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp48.wav,KL,ru,pour gabriel,48,1.340000,2.040000,pour gabriel
+utt_00730,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp60.wav,KL,ru,pour gabriel,60,1.555760,2.300000,pour gabriel
+utt_00731,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp75.wav,KL,ru,pour gabriel,75,1.360000,2.130000,pour gabriel
+utt_00732,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp6.wav,KV,ru,pour gabriel,6,1.200000,2.250000,pour gabriel
+utt_00733,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp22.wav,KV,ru,pour gabriel,22,1.140000,2.220000,pour gabriel
+utt_00734,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp33.wav,KV,ru,pour gabriel,33,1.090000,1.970000,pour gabriel
+utt_00735,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp48.wav,KV,ru,pour gabriel,48,1.050000,1.950000,pour gabriel
+utt_00736,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp60.wav,KV,ru,pour gabriel,60,1.190000,2.020000,pour gabriel
+utt_00737,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp75.wav,KV,ru,pour gabriel,75,1.120000,2.000000,pour gabriel
+utt_00738,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp6.wav,MD,fr,pour gabriel,6,0.570000,1.250000,pour gabriel
+utt_00739,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp22.wav,MD,fr,pour gabriel,22,1.310000,2.080000,pour gabriel
+utt_00740,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp33.wav,MD,fr,pour gabriel,33,0.720000,1.490000,pour gabriel
+utt_00741,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp48.wav,MD,fr,pour gabriel,48,0.640000,1.250000,pour gabriel
+utt_00742,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp60.wav,MD,fr,pour gabriel,60,0.850000,1.560000,pour gabriel
+utt_00743,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp75.wav,MD,fr,pour gabriel,75,1.140000,1.810000,pour gabriel
+utt_00744,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp6.wav,MM,ru,pour gabriel,6,1.040000,1.919047,pour gabriel
+utt_00745,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp22.wav,MM,ru,pour gabriel,22,0.890000,1.840000,pour gabriel
+utt_00746,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp33.wav,MM,ru,pour gabriel,33,0.890000,1.950000,pour gabriel
+utt_00747,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp48.wav,MM,ru,pour gabriel,48,0.930000,1.930000,pour gabriel
+utt_00748,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp60.wav,MM,ru,pour gabriel,60,0.920000,1.930000,pour gabriel
+utt_00749,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp75.wav,MM,ru,pour gabriel,75,1.000000,1.980000,pour gabriel
+utt_00750,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp6.wav,RN,ru,pour gabriel,6,1.220000,2.190000,pour gabriel
+utt_00751,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp22.wav,RN,ru,pour gabriel,22,2.470000,3.310000,pour gabriel
+utt_00752,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp33.wav,RN,ru,pour gabriel,33,0.530000,1.580000,pour gabriel
+utt_00753,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp48.wav,RN,ru,pour gabriel,48,0.540000,1.540000,pour gabriel
+utt_00754,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp60.wav,RN,ru,pour gabriel,60,0.781378,1.660000,pour gabriel
+utt_00755,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp75.wav,RN,ru,pour gabriel,75,0.550000,1.475449,pour gabriel
+utt_00756,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp6.wav,SD,fr,pour gabriel,6,0.655846,1.201310,pour gabriel
+utt_00757,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp22.wav,SD,fr,pour gabriel,22,0.740000,1.500000,pour gabriel
+utt_00758,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp33.wav,SD,fr,pour gabriel,33,0.970000,1.750000,pour gabriel
+utt_00759,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp48.wav,SD,fr,pour gabriel,48,0.710000,1.580000,pour gabriel
+utt_00760,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp60.wav,SD,fr,pour gabriel,60,0.980000,1.720000,pour gabriel
+utt_00761,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp75.wav,SD,fr,pour gabriel,75,1.010000,1.800000,pour gabriel
+utt_00762,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp6.wav,SH,fr,pour gabriel,6,0.990000,1.590000,pour gabriel
+utt_00763,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp22.wav,SH,fr,pour gabriel,22,0.830000,1.440000,pour gabriel
+utt_00764,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp33.wav,SH,fr,pour gabriel,33,1.130000,1.760000,pour gabriel
+utt_00765,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp48.wav,SH,fr,pour gabriel,48,1.110000,1.720000,pour gabriel
+utt_00766,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp60.wav,SH,fr,pour gabriel,60,0.973739,1.580000,pour gabriel
+utt_00767,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp75.wav,SH,fr,pour gabriel,75,0.640000,1.260000,pour gabriel
+utt_00768,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp22.wav,SV,fr,pour gabriel,22,0.909886,1.680000,pour gabriel
+utt_00769,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp33.wav,SV,fr,pour gabriel,33,0.730000,1.490000,pour gabriel
+utt_00770,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp48.wav,SV,fr,pour gabriel,48,1.029248,1.890000,pour gabriel
+utt_00771,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp60.wav,SV,fr,pour gabriel,60,0.991938,1.670000,pour gabriel
+utt_00772,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp75.wav,SV,fr,pour gabriel,75,0.920000,1.680000,pour gabriel
+utt_00773,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp6.wav,UR,ru,pour gabriel,6,1.253570,2.140000,pour gabriel
+utt_00774,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp22.wav,UR,ru,pour gabriel,22,1.250000,1.975393,pour gabriel
+utt_00775,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp33.wav,UR,ru,pour gabriel,33,1.360000,2.120000,pour gabriel
+utt_00776,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp48.wav,UR,ru,pour gabriel,48,1.369119,2.170000,pour gabriel
+utt_00777,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp60.wav,UR,ru,pour gabriel,60,1.130000,1.830000,pour gabriel
+utt_00778,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp75.wav,UR,ru,pour gabriel,75,1.130000,1.790000,pour gabriel
+utt_00779,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp6.wav,UV,ru,pour gabriel,6,2.660000,3.810000,pour gabriel
+utt_00780,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp22.wav,UV,ru,pour gabriel,22,1.270000,2.320000,pour gabriel
+utt_00781,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp33.wav,UV,ru,pour gabriel,33,2.108849,3.170000,pour gabriel
+utt_00782,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp48.wav,UV,ru,pour gabriel,48,1.700000,2.580000,pour gabriel
+utt_00783,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp60.wav,UV,ru,pour gabriel,60,1.300000,2.080000,pour gabriel
+utt_00784,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp75.wav,UV,ru,pour gabriel,75,1.310102,2.230000,pour gabriel
+utt_00785,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp6.wav,YC,fr,pour gabriel,6,1.039223,1.960000,pour gabriel
+utt_00786,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp22.wav,YC,fr,pour gabriel,22,1.333854,2.200000,pour gabriel
+utt_00787,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp33.wav,YC,fr,pour gabriel,33,1.220000,2.100000,pour gabriel
+utt_00788,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp48.wav,YC,fr,pour gabriel,48,1.070000,1.870000,pour gabriel
+utt_00789,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp60.wav,YC,fr,pour gabriel,60,0.991238,1.890000,pour gabriel
+utt_00790,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp75.wav,YC,fr,pour gabriel,75,1.059986,1.840000,pour gabriel
+utt_00791,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp7.wav,AB,ru,louche,7,1.146139,1.670000,louche
+utt_00792,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp17.wav,AB,ru,louche,17,1.248825,1.730000,louche
+utt_00793,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp27.wav,AB,ru,louche,27,1.090000,1.583760,louche
+utt_00794,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp40.wav,AB,ru,louche,40,1.060000,1.550928,louche
+utt_00795,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp62.wav,AB,ru,louche,62,1.046001,1.520000,louche
+utt_00796,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp65.wav,AB,ru,louche,65,0.735349,1.203162,louche
+utt_00797,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp7.wav,AB2,ru,louche,7,1.210739,1.660000,louche
+utt_00798,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp17.wav,AB2,ru,louche,17,1.470000,1.910000,louche
+utt_00799,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp27.wav,AB2,ru,louche,27,1.302988,1.750000,louche
+utt_00800,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp40.wav,AB2,ru,louche,40,1.310000,1.810000,louche
+utt_00801,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp62.wav,AB2,ru,louche,62,1.240000,1.661803,louche
+utt_00802,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp65.wav,AB2,ru,louche,65,1.270000,1.650000,louche
+utt_00803,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp7.wav,AG,fr,louche,7,1.660000,2.030000,louche
+utt_00804,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp17.wav,AG,fr,louche,17,1.470000,1.770000,louche
+utt_00805,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp27.wav,AG,fr,louche,27,1.610000,1.910000,louche
+utt_00806,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp40.wav,AG,fr,louche,40,1.700000,1.980000,louche
+utt_00807,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp62.wav,AG,fr,louche,62,1.430000,1.730000,louche
+utt_00808,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp65.wav,AG,fr,louche,65,1.000000,1.270000,louche
+utt_00809,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp7.wav,AN,fr,louche,7,0.610000,0.840000,louche
+utt_00810,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp17.wav,AN,fr,louche,17,0.578664,0.810000,louche
+utt_00811,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp27.wav,AN,fr,louche,27,0.637104,0.890000,louche
+utt_00812,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp40.wav,AN,fr,louche,40,0.740000,0.970000,louche
+utt_00813,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp62.wav,AN,fr,louche,62,0.599188,0.830000,louche
+utt_00814,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp65.wav,AN,fr,louche,65,0.650000,0.950000,louche
+utt_00815,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp7.wav,AR,fr,louche,7,0.830000,1.270000,louche
+utt_00816,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp17.wav,AR,fr,louche,17,0.600000,0.970000,louche
+utt_00817,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp27.wav,AR,fr,louche,27,0.690000,1.030000,louche
+utt_00818,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp40.wav,AR,fr,louche,40,0.610000,0.970000,louche
+utt_00819,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp62.wav,AR,fr,louche,62,0.590000,0.960000,louche
+utt_00820,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp65.wav,AR,fr,louche,65,0.710000,0.970000,louche
+utt_00821,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp7.wav,CB,fr,louche,7,1.060000,1.410000,louche
+utt_00822,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp17.wav,CB,fr,louche,17,0.950000,1.340000,louche
+utt_00823,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp27.wav,CB,fr,louche,27,0.900000,1.270000,louche
+utt_00824,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp40.wav,CB,fr,louche,40,1.000000,1.520000,louche
+utt_00825,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp62.wav,CB,fr,louche,62,0.820000,1.280000,louche
+utt_00826,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp65.wav,CB,fr,louche,65,0.742233,1.070000,louche
+utt_00827,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp7.wav,DD,ru,louche,7,1.000000,1.550000,louche
+utt_00828,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp17.wav,DD,ru,louche,17,0.920000,1.500000,louche
+utt_00829,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp27.wav,DD,ru,louche,27,0.980000,1.540000,louche
+utt_00830,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp40.wav,DD,ru,louche,40,0.775730,1.280000,louche
+utt_00831,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp62.wav,DD,ru,louche,62,0.490000,0.970000,louche
+utt_00832,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp65.wav,DD,ru,louche,65,0.770000,1.250000,louche
+utt_00833,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp7.wav,KB,ru,louche,7,1.620000,2.160000,louche
+utt_00834,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp17.wav,KB,ru,louche,17,1.320000,1.750000,louche
+utt_00835,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp27.wav,KB,ru,louche,27,1.351695,1.880000,louche
+utt_00836,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp40.wav,KB,ru,louche,40,1.350000,1.890000,louche
+utt_00837,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp62.wav,KB,ru,louche,62,1.850000,2.452328,louche
+utt_00838,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp65.wav,KB,ru,louche,65,0.960000,1.460000,louche
+utt_00839,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp7.wav,KL,ru,louche,7,1.680000,1.960000,louche
+utt_00840,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp17.wav,KL,ru,louche,17,0.946766,1.200000,louche
+utt_00841,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp27.wav,KL,ru,louche,27,0.780000,1.050000,louche
+utt_00842,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp40.wav,KL,ru,louche,40,1.190000,1.440000,louche
+utt_00843,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp62.wav,KL,ru,louche,62,1.100000,1.350000,louche
+utt_00844,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp65.wav,KL,ru,louche,65,1.230000,1.480000,louche
+utt_00845,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp7.wav,KV,ru,louche,7,1.450000,1.950000,louche
+utt_00846,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp17.wav,KV,ru,louche,17,1.540000,2.020000,louche
+utt_00847,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp27.wav,KV,ru,louche,27,1.230000,1.650000,louche
+utt_00848,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp40.wav,KV,ru,louche,40,0.920000,1.330000,louche
+utt_00849,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp62.wav,KV,ru,louche,62,0.740000,1.220000,louche
+utt_00850,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp65.wav,KV,ru,louche,65,1.190000,1.550000,louche
+utt_00851,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp7.wav,MD,fr,louche,7,0.580000,1.060000,louche
+utt_00852,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp17.wav,MD,fr,louche,17,0.520000,0.900000,louche
+utt_00853,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp27.wav,MD,fr,louche,27,0.442769,0.860000,louche
+utt_00854,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp40.wav,MD,fr,louche,40,0.530000,0.810000,louche
+utt_00855,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp62.wav,MD,fr,louche,62,0.520000,0.870000,louche
+utt_00856,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp65.wav,MD,fr,louche,65,0.600000,0.850000,louche
+utt_00857,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp7.wav,MM,ru,louche,7,0.890000,1.350000,louche
+utt_00858,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp17.wav,MM,ru,louche,17,0.670600,1.160000,louche
+utt_00859,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp27.wav,MM,ru,louche,27,0.830000,1.320000,louche
+utt_00860,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp40.wav,MM,ru,louche,40,1.120000,1.590000,louche
+utt_00861,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp62.wav,MM,ru,louche,62,0.840000,1.330000,louche
+utt_00862,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp65.wav,MM,ru,louche,65,0.810000,1.280000,louche
+utt_00863,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp7.wav,RN,ru,louche,7,1.133403,1.510000,louche
+utt_00864,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp17.wav,RN,ru,louche,17,0.800000,1.330000,louche
+utt_00865,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp27.wav,RN,ru,louche,27,0.675446,1.180000,louche
+utt_00866,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp40.wav,RN,ru,louche,40,0.630000,1.200000,louche
+utt_00867,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp62.wav,RN,ru,louche,62,0.620000,1.120000,louche
+utt_00868,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp65.wav,RN,ru,louche,65,0.860000,1.310000,louche
+utt_00869,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp7.wav,SD,fr,louche,7,0.831986,1.140000,louche
+utt_00870,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp17.wav,SD,fr,louche,17,0.673071,1.025857,louche
+utt_00871,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp27.wav,SD,fr,louche,27,0.890000,1.280000,louche
+utt_00872,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp40.wav,SD,fr,louche,40,0.730476,1.160000,louche
+utt_00873,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp62.wav,SD,fr,louche,62,0.949434,1.310000,louche
+utt_00874,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp65.wav,SD,fr,louche,65,1.040000,1.290000,louche
+utt_00875,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp7.wav,SH,fr,louche,7,1.003301,1.260000,louche
+utt_00876,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp17.wav,SH,fr,louche,17,1.080000,1.310000,louche
+utt_00877,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp27.wav,SH,fr,louche,27,0.950000,1.210000,louche
+utt_00878,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp40.wav,SH,fr,louche,40,0.860000,1.100000,louche
+utt_00879,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp62.wav,SH,fr,louche,62,1.010000,1.220000,louche
+utt_00880,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp65.wav,SH,fr,louche,65,0.960000,1.180000,louche
+utt_00881,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp7.wav,SV,fr,louche,7,1.110000,1.400000,louche
+utt_00882,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp17.wav,SV,fr,louche,17,1.041175,1.350000,louche
+utt_00883,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp27.wav,SV,fr,louche,27,1.070000,1.409538,louche
+utt_00884,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp40.wav,SV,fr,louche,40,0.721171,1.000000,louche
+utt_00885,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp62.wav,SV,fr,louche,62,1.100000,1.430000,louche
+utt_00886,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp65.wav,SV,fr,louche,65,1.104111,1.350000,louche
+utt_00887,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp7.wav,UR,ru,louche,7,1.277878,1.630000,louche
+utt_00888,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp17.wav,UR,ru,louche,17,1.257549,1.520000,louche
+utt_00889,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp27.wav,UR,ru,louche,27,1.171082,1.430000,louche
+utt_00890,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp40.wav,UR,ru,louche,40,1.323820,1.660000,louche
+utt_00891,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp62.wav,UR,ru,louche,62,1.210000,1.510000,louche
+utt_00892,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp65.wav,UR,ru,louche,65,1.300000,1.570000,louche
+utt_00893,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp7.wav,UV,ru,louche,7,2.424884,2.813637,louche
+utt_00894,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp17.wav,UV,ru,louche,17,1.305517,1.700000,louche
+utt_00895,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp27.wav,UV,ru,louche,27,1.902422,2.320000,louche
+utt_00896,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp40.wav,UV,ru,louche,40,1.391769,1.790000,louche
+utt_00897,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp62.wav,UV,ru,louche,62,1.511449,1.870000,louche
+utt_00898,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp65.wav,UV,ru,louche,65,1.300000,1.630000,louche
+utt_00899,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp7.wav,YC,fr,louche,7,1.040000,1.520000,louche
+utt_00900,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp17.wav,YC,fr,louche,17,1.450000,1.840000,louche
+utt_00901,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp27.wav,YC,fr,louche,27,1.320000,1.650000,louche
+utt_00902,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp40.wav,YC,fr,louche,40,1.130000,1.440000,louche
+utt_00903,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp62.wav,YC,fr,louche,62,1.220000,1.590000,louche
+utt_00904,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp65.wav,YC,fr,louche,65,1.060000,1.360000,louche
+utt_00905,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp9.wav,AB,ru,tulle,9,1.450000,1.810000,tulle
+utt_00906,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp16.wav,AB,ru,tulle,16,1.231492,1.590000,tulle
+utt_00907,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp34.wav,AB,ru,tulle,34,1.120000,1.490000,tulle
+utt_00908,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp44.wav,AB,ru,tulle,44,0.850000,1.230000,tulle
+utt_00909,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp53.wav,AB,ru,tulle,53,0.960000,1.330000,tulle
+utt_00910,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp77.wav,AB,ru,tulle,77,0.770000,1.140000,tulle
+utt_00911,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp9.wav,AB2,ru,tulle,9,1.589446,1.940000,tulle
+utt_00912,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp16.wav,AB2,ru,tulle,16,1.390000,1.777939,tulle
+utt_00913,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp34.wav,AB2,ru,tulle,34,1.396113,1.770000,tulle
+utt_00914,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp44.wav,AB2,ru,tulle,44,1.720000,2.170000,tulle
+utt_00915,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp53.wav,AB2,ru,tulle,53,1.710000,2.020000,tulle
+utt_00916,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp77.wav,AB2,ru,tulle,77,1.540000,1.820000,tulle
+utt_00917,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp9.wav,AG,fr,tulle,9,1.719558,2.040000,tulle
+utt_00918,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp16.wav,AG,fr,tulle,16,1.490000,1.800000,tulle
+utt_00919,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp34.wav,AG,fr,tulle,34,1.740000,2.030000,tulle
+utt_00920,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp44.wav,AG,fr,tulle,44,1.570000,1.910000,tulle
+utt_00921,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp53.wav,AG,fr,tulle,53,1.440000,1.740000,tulle
+utt_00922,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp77.wav,AG,fr,tulle,77,1.640000,1.940000,tulle
+utt_00923,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp9.wav,AN,fr,tulle,9,0.760000,1.010000,tulle
+utt_00924,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp16.wav,AN,fr,tulle,16,0.670000,0.900000,tulle
+utt_00925,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp34.wav,AN,fr,tulle,34,0.670000,0.890000,tulle
+utt_00926,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp44.wav,AN,fr,tulle,44,0.690000,0.930000,tulle
+utt_00927,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp53.wav,AN,fr,tulle,53,0.530000,0.780000,tulle
+utt_00928,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp77.wav,AN,fr,tulle,77,0.540000,0.830000,tulle
+utt_00929,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp9.wav,AR,fr,tulle,9,0.700000,1.080000,tulle
+utt_00930,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp16.wav,AR,fr,tulle,16,0.630000,0.950000,tulle
+utt_00931,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp34.wav,AR,fr,tulle,34,0.730000,1.050000,tulle
+utt_00932,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp44.wav,AR,fr,tulle,44,0.430000,0.740000,tulle
+utt_00933,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp53.wav,AR,fr,tulle,53,0.660000,1.000000,tulle
+utt_00934,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp77.wav,AR,fr,tulle,77,0.600000,0.960000,tulle
+utt_00935,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp9.wav,CB,fr,tulle,9,0.770000,1.150000,tulle
+utt_00936,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp16.wav,CB,fr,tulle,16,1.060000,1.340000,tulle
+utt_00937,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp34.wav,CB,fr,tulle,34,1.000000,1.330000,tulle
+utt_00938,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp44.wav,CB,fr,tulle,44,0.820000,1.220000,tulle
+utt_00939,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp53.wav,CB,fr,tulle,53,0.930000,1.320000,tulle
+utt_00940,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp77.wav,CB,fr,tulle,77,0.750000,1.120000,tulle
+utt_00941,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp9.wav,DD,ru,tulle,9,0.950000,1.320000,tulle
+utt_00942,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp16.wav,DD,ru,tulle,16,1.570000,2.020000,tulle
+utt_00943,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp34.wav,DD,ru,tulle,34,0.700000,1.100000,tulle
+utt_00944,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp44.wav,DD,ru,tulle,44,0.600000,0.980000,tulle
+utt_00945,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp53.wav,DD,ru,tulle,53,0.630000,1.080000,tulle
+utt_00946,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp77.wav,DD,ru,tulle,77,0.610000,0.960000,tulle
+utt_00947,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp9.wav,KB,ru,tulle,9,1.590000,2.020000,tulle
+utt_00948,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp16.wav,KB,ru,tulle,16,1.200000,1.640000,tulle
+utt_00949,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp34.wav,KB,ru,tulle,34,1.550000,1.980000,tulle
+utt_00950,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp44.wav,KB,ru,tulle,44,1.840000,2.220000,tulle
+utt_00951,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp53.wav,KB,ru,tulle,53,1.710000,2.168937,tulle
+utt_00952,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp77.wav,KB,ru,tulle,77,0.980000,1.506365,tulle
+utt_00953,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp9.wav,KL,ru,tulle,9,1.400000,1.640000,tulle
+utt_00954,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp16.wav,KL,ru,tulle,16,1.360000,1.580000,tulle
+utt_00955,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp34.wav,KL,ru,tulle,34,1.280000,1.520000,tulle
+utt_00956,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp44.wav,KL,ru,tulle,44,1.197094,1.440000,tulle
+utt_00957,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp53.wav,KL,ru,tulle,53,1.110000,1.340000,tulle
+utt_00958,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp77.wav,KL,ru,tulle,77,1.050000,1.250000,tulle
+utt_00959,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp9.wav,KV,ru,tulle,9,1.030000,1.450000,tulle
+utt_00960,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp16.wav,KV,ru,tulle,16,1.326974,1.830000,tulle
+utt_00961,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp34.wav,KV,ru,tulle,34,0.930000,1.320000,tulle
+utt_00962,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp44.wav,KV,ru,tulle,44,0.850000,1.240000,tulle
+utt_00963,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp53.wav,KV,ru,tulle,53,0.930000,1.400000,tulle
+utt_00964,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp77.wav,KV,ru,tulle,77,1.100000,1.490000,tulle
+utt_00965,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp9.wav,MD,fr,tulle,9,0.990000,1.430000,tulle
+utt_00966,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp16.wav,MD,fr,tulle,16,0.550000,0.960000,tulle
+utt_00967,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp34.wav,MD,fr,tulle,34,0.700000,1.160000,tulle
+utt_00968,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp44.wav,MD,fr,tulle,44,0.790000,1.190000,tulle
+utt_00969,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp53.wav,MD,fr,tulle,53,0.710000,1.120000,tulle
+utt_00970,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp77.wav,MD,fr,tulle,77,0.610000,1.030000,tulle
+utt_00971,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp9.wav,MM,ru,tulle,9,0.820000,1.140000,tulle
+utt_00972,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp16.wav,MM,ru,tulle,16,0.800000,1.138870,tulle
+utt_00973,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp34.wav,MM,ru,tulle,34,1.032997,1.400000,tulle
+utt_00974,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp44.wav,MM,ru,tulle,44,1.000000,1.360000,tulle
+utt_00975,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp53.wav,MM,ru,tulle,53,1.200000,1.560000,tulle
+utt_00976,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp77.wav,MM,ru,tulle,77,1.100000,1.490000,tulle
+utt_00977,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp9.wav,RN,ru,tulle,9,1.130000,1.550000,tulle
+utt_00978,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp16.wav,RN,ru,tulle,16,1.360000,1.910000,tulle
+utt_00979,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp34.wav,RN,ru,tulle,34,0.620000,1.160000,tulle
+utt_00980,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp44.wav,RN,ru,tulle,44,0.930000,1.420000,tulle
+utt_00981,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp53.wav,RN,ru,tulle,53,0.610000,1.080000,tulle
+utt_00982,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp77.wav,RN,ru,tulle,77,0.860000,1.390000,tulle
+utt_00983,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp9.wav,SD,fr,tulle,9,0.760000,1.070000,tulle
+utt_00984,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp16.wav,SD,fr,tulle,16,0.800000,1.100000,tulle
+utt_00985,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp34.wav,SD,fr,tulle,34,0.850000,1.230000,tulle
+utt_00986,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp44.wav,SD,fr,tulle,44,0.840000,1.200000,tulle
+utt_00987,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp53.wav,SD,fr,tulle,53,0.800000,1.180000,tulle
+utt_00988,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp77.wav,SD,fr,tulle,77,0.830000,1.220000,tulle
+utt_00989,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp9.wav,SH,fr,tulle,9,1.110000,1.320000,tulle
+utt_00990,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp16.wav,SH,fr,tulle,16,0.970000,1.260000,tulle
+utt_00991,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp34.wav,SH,fr,tulle,34,1.130000,1.370000,tulle
+utt_00992,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp44.wav,SH,fr,tulle,44,0.930000,1.170000,tulle
+utt_00993,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp53.wav,SH,fr,tulle,53,1.000000,1.240000,tulle
+utt_00994,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp77.wav,SH,fr,tulle,77,0.860000,1.130000,tulle
+utt_00995,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp9.wav,SV,fr,tulle,9,0.630000,0.940000,tulle
+utt_00996,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp16.wav,SV,fr,tulle,16,1.220000,1.484136,tulle
+utt_00997,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp34.wav,SV,fr,tulle,34,0.980000,1.320000,tulle
+utt_00998,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp44.wav,SV,fr,tulle,44,1.140000,1.460000,tulle
+utt_00999,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp53.wav,SV,fr,tulle,53,1.100000,1.450000,tulle
+utt_01000,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp77.wav,SV,fr,tulle,77,0.990000,1.340000,tulle
+utt_01001,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp9.wav,UR,ru,tulle,9,1.520000,1.800000,tulle
+utt_01002,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp16.wav,UR,ru,tulle,16,1.750000,2.030000,tulle
+utt_01003,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp34.wav,UR,ru,tulle,34,1.260000,1.630000,tulle
+utt_01004,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp44.wav,UR,ru,tulle,44,1.201603,1.520000,tulle
+utt_01005,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp53.wav,UR,ru,tulle,53,1.320000,1.622769,tulle
+utt_01006,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp77.wav,UR,ru,tulle,77,1.420000,1.690000,tulle
+utt_01007,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp9.wav,UV,ru,tulle,9,1.850000,2.100000,tulle
+utt_01008,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp16.wav,UV,ru,tulle,16,1.550000,1.826868,tulle
+utt_01009,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp34.wav,UV,ru,tulle,34,1.360000,1.640082,tulle
+utt_01010,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp44.wav,UV,ru,tulle,44,1.527228,1.810000,tulle
+utt_01011,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp53.wav,UV,ru,tulle,53,1.330000,1.570000,tulle
+utt_01012,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp77.wav,UV,ru,tulle,77,1.530000,2.015276,tulle
+utt_01013,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp9.wav,YC,fr,tulle,9,1.361875,1.730000,tulle
+utt_01014,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp16.wav,YC,fr,tulle,16,1.330000,1.740000,tulle
+utt_01015,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp34.wav,YC,fr,tulle,34,1.220000,1.660000,tulle
+utt_01016,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp44.wav,YC,fr,tulle,44,1.080000,1.410000,tulle
+utt_01017,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp53.wav,YC,fr,tulle,53,1.330000,1.790000,tulle
+utt_01018,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp77.wav,YC,fr,tulle,77,1.060000,1.450000,tulle
+utt_01019,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp10.wav,AB,ru,juxtaposer,10,1.366952,2.470000,juxtaposer
+utt_01020,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp36.wav,AB,ru,juxtaposer,36,1.000431,1.970000,juxtaposer
+utt_01021,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp46.wav,AB,ru,juxtaposer,46,0.894856,1.860000,juxtaposer
+utt_01022,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp61.wav,AB,ru,juxtaposer,61,0.890990,1.870000,juxtaposer
+utt_01023,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp70.wav,AB,ru,juxtaposer,70,0.774810,1.700000,juxtaposer
+utt_01024,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp73.wav,AB,ru,juxtaposer,73,0.740000,1.710000,juxtaposer
+utt_01025,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp10.wav,AB2,ru,juxtaposer,10,1.680000,2.690000,juxtaposer
+utt_01026,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp36.wav,AB2,ru,juxtaposer,36,1.390000,2.350000,juxtaposer
+utt_01027,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp46.wav,AB2,ru,juxtaposer,46,1.410000,2.420000,juxtaposer
+utt_01028,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp61.wav,AB2,ru,juxtaposer,61,1.210000,2.010000,juxtaposer
+utt_01029,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp70.wav,AB2,ru,juxtaposer,70,1.460000,2.360000,juxtaposer
+utt_01030,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp73.wav,AB2,ru,juxtaposer,73,1.640000,2.330000,juxtaposer
+utt_01031,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp10.wav,AG,fr,juxtaposer,10,1.330000,2.100000,juxtaposer
+utt_01032,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp36.wav,AG,fr,juxtaposer,36,1.230000,1.950000,juxtaposer
+utt_01033,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp46.wav,AG,fr,juxtaposer,46,1.530000,2.220000,juxtaposer
+utt_01034,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp61.wav,AG,fr,juxtaposer,61,1.582280,2.280000,juxtaposer
+utt_01035,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp70.wav,AG,fr,juxtaposer,70,1.480000,2.180000,juxtaposer
+utt_01036,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp73.wav,AG,fr,juxtaposer,73,1.129149,1.810000,juxtaposer
+utt_01037,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp10.wav,AN,fr,juxtaposer,10,0.620000,1.260000,juxtaposer
+utt_01038,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp36.wav,AN,fr,juxtaposer,36,0.580000,1.230000,juxtaposer
+utt_01039,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp46.wav,AN,fr,juxtaposer,46,0.472575,1.130000,juxtaposer
+utt_01040,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp61.wav,AN,fr,juxtaposer,61,0.480000,1.120000,juxtaposer
+utt_01041,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp70.wav,AN,fr,juxtaposer,70,0.590000,1.320000,juxtaposer
+utt_01042,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp73.wav,AN,fr,juxtaposer,73,0.530000,1.250000,juxtaposer
+utt_01043,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp10.wav,AR,fr,juxtaposer,10,0.620000,1.400000,juxtaposer
+utt_01044,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp36.wav,AR,fr,juxtaposer,36,0.700000,1.460000,juxtaposer
+utt_01045,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp46.wav,AR,fr,juxtaposer,46,0.530000,1.240000,juxtaposer
+utt_01046,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp61.wav,AR,fr,juxtaposer,61,0.590000,1.310000,juxtaposer
+utt_01047,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp70.wav,AR,fr,juxtaposer,70,0.510000,1.200000,juxtaposer
+utt_01048,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp73.wav,AR,fr,juxtaposer,73,0.580000,1.290000,juxtaposer
+utt_01049,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp10.wav,CB,fr,juxtaposer,10,0.720000,1.410000,juxtaposer
+utt_01050,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp36.wav,CB,fr,juxtaposer,36,0.870000,1.550000,juxtaposer
+utt_01051,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp46.wav,CB,fr,juxtaposer,46,0.790000,1.480000,juxtaposer
+utt_01052,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp61.wav,CB,fr,juxtaposer,61,0.690000,1.350000,juxtaposer
+utt_01053,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp70.wav,CB,fr,juxtaposer,70,0.750000,1.510000,juxtaposer
+utt_01054,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp73.wav,CB,fr,juxtaposer,73,0.850000,1.560000,juxtaposer
+utt_01055,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp10.wav,DD,ru,juxtaposer,10,0.830000,1.670000,juxtaposer
+utt_01056,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp36.wav,DD,ru,juxtaposer,36,0.750000,1.640000,juxtaposer
+utt_01057,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp46.wav,DD,ru,juxtaposer,46,1.040000,1.870000,juxtaposer
+utt_01058,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp61.wav,DD,ru,juxtaposer,61,0.560000,1.320000,juxtaposer
+utt_01059,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp70.wav,DD,ru,juxtaposer,70,0.720000,1.550000,juxtaposer
+utt_01060,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp73.wav,DD,ru,juxtaposer,73,1.240000,2.050000,juxtaposer
+utt_01061,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp10.wav,KB,ru,juxtaposer,10,1.540000,2.510000,juxtaposer
+utt_01062,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp36.wav,KB,ru,juxtaposer,36,1.400000,2.450000,juxtaposer
+utt_01063,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp46.wav,KB,ru,juxtaposer,46,1.760000,2.830000,juxtaposer
+utt_01064,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp61.wav,KB,ru,juxtaposer,61,1.440000,2.500000,juxtaposer
+utt_01065,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp70.wav,KB,ru,juxtaposer,70,1.340000,2.430000,juxtaposer
+utt_01066,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp73.wav,KB,ru,juxtaposer,73,1.050000,1.970000,juxtaposer
+utt_01067,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp10.wav,KL,ru,juxtaposer,10,1.610000,2.260000,juxtaposer
+utt_01068,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp36.wav,KL,ru,juxtaposer,36,1.200000,1.890000,juxtaposer
+utt_01069,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp46.wav,KL,ru,juxtaposer,46,1.210177,1.830000,juxtaposer
+utt_01070,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp61.wav,KL,ru,juxtaposer,61,1.250000,1.870000,juxtaposer
+utt_01071,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp70.wav,KL,ru,juxtaposer,70,1.220000,1.860000,juxtaposer
+utt_01072,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp73.wav,KL,ru,juxtaposer,73,0.930000,1.560000,juxtaposer
+utt_01073,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp10.wav,KV,ru,juxtaposer,10,1.100000,1.940000,juxtaposer
+utt_01074,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp36.wav,KV,ru,juxtaposer,36,1.123100,1.890000,juxtaposer
+utt_01075,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp46.wav,KV,ru,juxtaposer,46,0.870000,1.650000,juxtaposer
+utt_01076,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp61.wav,KV,ru,juxtaposer,61,0.730000,1.500000,juxtaposer
+utt_01077,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp70.wav,KV,ru,juxtaposer,70,0.910000,1.670000,juxtaposer
+utt_01078,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp73.wav,KV,ru,juxtaposer,73,0.920000,1.680000,juxtaposer
+utt_01079,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp10.wav,MD,fr,juxtaposer,10,0.750000,1.450000,juxtaposer
+utt_01080,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp36.wav,MD,fr,juxtaposer,36,0.830000,1.680000,juxtaposer
+utt_01081,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp46.wav,MD,fr,juxtaposer,46,0.697252,1.440000,juxtaposer
+utt_01082,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp61.wav,MD,fr,juxtaposer,61,0.580000,1.210000,juxtaposer
+utt_01083,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp70.wav,MD,fr,juxtaposer,70,0.810000,1.490000,juxtaposer
+utt_01084,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp73.wav,MD,fr,juxtaposer,73,0.660000,1.230000,juxtaposer
+utt_01085,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp10.wav,MM,ru,juxtaposer,10,1.193792,2.160000,juxtaposer
+utt_01086,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp36.wav,MM,ru,juxtaposer,36,0.770256,1.660000,juxtaposer
+utt_01087,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp46.wav,MM,ru,juxtaposer,46,1.060000,2.040000,juxtaposer
+utt_01088,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp61.wav,MM,ru,juxtaposer,61,0.911289,1.770000,juxtaposer
+utt_01089,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp70.wav,MM,ru,juxtaposer,70,0.630000,1.570000,juxtaposer
+utt_01090,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp73.wav,MM,ru,juxtaposer,73,0.828956,1.750000,juxtaposer
+utt_01091,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp10.wav,RN,ru,juxtaposer,10,2.990000,4.269344,juxtaposer
+utt_01092,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp36.wav,RN,ru,juxtaposer,36,0.950000,1.830000,juxtaposer
+utt_01093,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp46.wav,RN,ru,juxtaposer,46,0.850000,1.720000,juxtaposer
+utt_01094,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp61.wav,RN,ru,juxtaposer,61,0.830000,1.690000,juxtaposer
+utt_01095,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp70.wav,RN,ru,juxtaposer,70,0.870000,1.820000,juxtaposer
+utt_01096,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp73.wav,RN,ru,juxtaposer,73,0.480000,1.360000,juxtaposer
+utt_01097,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp10.wav,SD,fr,juxtaposer,10,0.724764,1.390000,juxtaposer
+utt_01098,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp36.wav,SD,fr,juxtaposer,36,1.159377,1.890000,juxtaposer
+utt_01099,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp46.wav,SD,fr,juxtaposer,46,0.650000,1.320000,juxtaposer
+utt_01100,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp61.wav,SD,fr,juxtaposer,61,0.884628,1.590000,juxtaposer
+utt_01101,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp70.wav,SD,fr,juxtaposer,70,0.884111,1.642872,juxtaposer
+utt_01102,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp73.wav,SD,fr,juxtaposer,73,0.860000,1.533887,juxtaposer
+utt_01103,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp10.wav,SH,fr,juxtaposer,10,0.977369,1.600000,juxtaposer
+utt_01104,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp36.wav,SH,fr,juxtaposer,36,1.120000,1.730000,juxtaposer
+utt_01105,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp46.wav,SH,fr,juxtaposer,46,0.904521,1.490000,juxtaposer
+utt_01106,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp61.wav,SH,fr,juxtaposer,61,0.982032,1.550000,juxtaposer
+utt_01107,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp70.wav,SH,fr,juxtaposer,70,0.957810,1.600000,juxtaposer
+utt_01108,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp73.wav,SH,fr,juxtaposer,73,0.990000,1.580000,juxtaposer
+utt_01109,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp10.wav,SV,fr,juxtaposer,10,0.590000,1.250000,juxtaposer
+utt_01110,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp36.wav,SV,fr,juxtaposer,36,1.100000,1.775887,juxtaposer
+utt_01111,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp46.wav,SV,fr,juxtaposer,46,1.320000,2.008321,juxtaposer
+utt_01112,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp61.wav,SV,fr,juxtaposer,61,1.100000,1.760000,juxtaposer
+utt_01113,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp70.wav,SV,fr,juxtaposer,70,1.290000,1.990000,juxtaposer
+utt_01114,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp73.wav,SV,fr,juxtaposer,73,0.898396,1.640000,juxtaposer
+utt_01115,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp10.wav,UR,ru,juxtaposer,10,1.980000,2.640000,juxtaposer
+utt_01116,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp36.wav,UR,ru,juxtaposer,36,1.323946,2.070000,juxtaposer
+utt_01117,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp46.wav,UR,ru,juxtaposer,46,1.880000,2.550000,juxtaposer
+utt_01118,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp61.wav,UR,ru,juxtaposer,61,1.310000,1.895930,juxtaposer
+utt_01119,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp70.wav,UR,ru,juxtaposer,70,1.452023,2.027331,juxtaposer
+utt_01120,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp73.wav,UR,ru,juxtaposer,73,1.380000,1.963945,juxtaposer
+utt_01121,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp10.wav,UV,ru,juxtaposer,10,2.010000,4.927981,juxtaposer
+utt_01122,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp36.wav,UV,ru,juxtaposer,36,1.900000,3.310000,juxtaposer
+utt_01123,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp46.wav,UV,ru,juxtaposer,46,1.662763,2.790000,juxtaposer
+utt_01124,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp61.wav,UV,ru,juxtaposer,61,1.440000,2.530000,juxtaposer
+utt_01125,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp70.wav,UV,ru,juxtaposer,70,1.680000,2.770000,juxtaposer
+utt_01126,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp73.wav,UV,ru,juxtaposer,73,1.531635,3.246764,juxtaposer
+utt_01127,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp10.wav,YC,fr,juxtaposer,10,1.300000,2.121007,juxtaposer
+utt_01128,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp36.wav,YC,fr,juxtaposer,36,1.540303,2.340000,juxtaposer
+utt_01129,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp46.wav,YC,fr,juxtaposer,46,1.560000,2.270000,juxtaposer
+utt_01130,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp61.wav,YC,fr,juxtaposer,61,0.840000,1.640000,juxtaposer
+utt_01131,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp70.wav,YC,fr,juxtaposer,70,0.840000,1.557926,juxtaposer
+utt_01132,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp73.wav,YC,fr,juxtaposer,73,1.070000,1.790000,juxtaposer
+utt_01133,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp11.wav,AB,ru,pas ceux,11,1.510000,2.150000,pas ceux
+utt_01134,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp19.wav,AB,ru,pas ceux,19,1.230000,1.860000,pas ceux
+utt_01135,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp25.wav,AB,ru,pas ceux,25,1.210000,1.870000,pas ceux
+utt_01136,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp39.wav,AB,ru,pas ceux,39,0.920000,1.640000,pas ceux
+utt_01137,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp56.wav,AB,ru,pas ceux,56,1.031696,1.650000,pas ceux
+utt_01138,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp74.wav,AB,ru,pas ceux,74,0.640000,1.310000,pas ceux
+utt_01139,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp11.wav,AB2,ru,pas ceux,11,1.660000,2.210000,pas ceux
+utt_01140,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp19.wav,AB2,ru,pas ceux,19,1.550000,2.200000,pas ceux
+utt_01141,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp25.wav,AB2,ru,pas ceux,25,1.360000,1.920329,pas ceux
+utt_01142,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp39.wav,AB2,ru,pas ceux,39,1.660000,2.260000,pas ceux
+utt_01143,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp56.wav,AB2,ru,pas ceux,56,1.530000,2.350000,pas ceux
+utt_01144,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp74.wav,AB2,ru,pas ceux,74,1.390000,1.965838,pas ceux
+utt_01145,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp11.wav,AG,fr,pas ceux,11,1.940000,2.400000,pas ceux
+utt_01146,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp19.wav,AG,fr,pas ceux,19,1.410000,1.840000,pas ceux
+utt_01147,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp25.wav,AG,fr,pas ceux,25,1.717580,2.070000,pas ceux
+utt_01148,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp39.wav,AG,fr,pas ceux,39,1.410000,1.780000,pas ceux
+utt_01149,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp56.wav,AG,fr,pas ceux,56,1.810000,2.260000,pas ceux
+utt_01150,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp74.wav,AG,fr,pas ceux,74,1.380000,1.860000,pas ceux
+utt_01151,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp11.wav,AN,fr,pas ceux,11,0.776555,1.100000,pas ceux
+utt_01152,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp19.wav,AN,fr,pas ceux,19,0.690000,1.040000,pas ceux
+utt_01153,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp25.wav,AN,fr,pas ceux,25,0.640000,0.960000,pas ceux
+utt_01154,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp39.wav,AN,fr,pas ceux,39,0.580000,0.930000,pas ceux
+utt_01155,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp56.wav,AN,fr,pas ceux,56,0.640000,1.020000,pas ceux
+utt_01156,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp74.wav,AN,fr,pas ceux,74,0.570000,0.940000,pas ceux
+utt_01157,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp11.wav,AR,fr,pas ceux,11,0.590000,1.040000,pas ceux
+utt_01158,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp19.wav,AR,fr,pas ceux,19,0.660000,1.110000,pas ceux
+utt_01159,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp25.wav,AR,fr,pas ceux,25,0.550000,1.010000,pas ceux
+utt_01160,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp39.wav,AR,fr,pas ceux,39,0.460000,0.880000,pas ceux
+utt_01161,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp56.wav,AR,fr,pas ceux,56,0.540000,0.970000,pas ceux
+utt_01162,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp74.wav,AR,fr,pas ceux,74,0.640000,1.080000,pas ceux
+utt_01163,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp11.wav,CB,fr,pas ceux,11,0.930000,1.290000,pas ceux
+utt_01164,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp19.wav,CB,fr,pas ceux,19,1.090000,1.470000,pas ceux
+utt_01165,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp25.wav,CB,fr,pas ceux,25,0.930000,1.360000,pas ceux
+utt_01166,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp39.wav,CB,fr,pas ceux,39,1.070000,1.480000,pas ceux
+utt_01167,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp56.wav,CB,fr,pas ceux,56,0.900000,1.360000,pas ceux
+utt_01168,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp74.wav,CB,fr,pas ceux,74,0.790000,1.340000,pas ceux
+utt_01169,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp11.wav,DD,ru,pas ceux,11,1.390000,1.890000,pas ceux
+utt_01170,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp19.wav,DD,ru,pas ceux,19,1.080000,1.590000,pas ceux
+utt_01171,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp25.wav,DD,ru,pas ceux,25,0.800000,1.390000,pas ceux
+utt_01172,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp39.wav,DD,ru,pas ceux,39,0.660000,1.310000,pas ceux
+utt_01173,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp56.wav,DD,ru,pas ceux,56,0.800000,1.290000,pas ceux
+utt_01174,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp74.wav,DD,ru,pas ceux,74,0.840000,1.330000,pas ceux
+utt_01175,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp11.wav,KB,ru,pas ceux,11,2.470000,3.010000,pas ceux
+utt_01176,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp19.wav,KB,ru,pas ceux,19,1.490000,2.060000,pas ceux
+utt_01177,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp25.wav,KB,ru,pas ceux,25,1.380000,1.880000,pas ceux
+utt_01178,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp39.wav,KB,ru,pas ceux,39,2.120000,2.650000,pas ceux
+utt_01179,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp56.wav,KB,ru,pas ceux,56,1.850000,2.340000,pas ceux
+utt_01180,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp74.wav,KB,ru,pas ceux,74,1.090000,1.600000,pas ceux
+utt_01181,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp11.wav,KL,ru,pas ceux,11,1.190000,1.640000,pas ceux
+utt_01182,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp19.wav,KL,ru,pas ceux,19,1.440000,1.800000,pas ceux
+utt_01183,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp25.wav,KL,ru,pas ceux,25,1.540000,1.910000,pas ceux
+utt_01184,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp39.wav,KL,ru,pas ceux,39,1.286330,1.650000,pas ceux
+utt_01185,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp56.wav,KL,ru,pas ceux,56,1.110000,1.460000,pas ceux
+utt_01186,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp74.wav,KL,ru,pas ceux,74,1.244823,1.570000,pas ceux
+utt_01187,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp11.wav,KV,ru,pas ceux,11,0.940000,1.880000,pas ceux
+utt_01188,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp19.wav,KV,ru,pas ceux,19,0.900000,1.720000,pas ceux
+utt_01189,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp25.wav,KV,ru,pas ceux,25,1.330000,1.990000,pas ceux
+utt_01190,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp39.wav,KV,ru,pas ceux,39,0.930000,1.520000,pas ceux
+utt_01191,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp56.wav,KV,ru,pas ceux,56,1.040000,1.670000,pas ceux
+utt_01192,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp74.wav,KV,ru,pas ceux,74,0.900000,1.580000,pas ceux
+utt_01193,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp11.wav,MD,fr,pas ceux,11,0.750000,1.220000,pas ceux
+utt_01194,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp19.wav,MD,fr,pas ceux,19,0.640000,1.250000,pas ceux
+utt_01195,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp25.wav,MD,fr,pas ceux,25,0.766485,1.230000,pas ceux
+utt_01196,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp39.wav,MD,fr,pas ceux,39,0.700000,1.110000,pas ceux
+utt_01197,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp56.wav,MD,fr,pas ceux,56,1.370000,1.740000,pas ceux
+utt_01198,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp74.wav,MD,fr,pas ceux,74,0.980000,1.410000,pas ceux
+utt_01199,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp11.wav,MM,ru,pas ceux,11,0.800000,1.810000,pas ceux
+utt_01200,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp19.wav,MM,ru,pas ceux,19,0.950000,1.675308,pas ceux
+utt_01201,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp25.wav,MM,ru,pas ceux,25,1.004291,1.620000,pas ceux
+utt_01202,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp39.wav,MM,ru,pas ceux,39,0.910000,1.470000,pas ceux
+utt_01203,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp56.wav,MM,ru,pas ceux,56,0.957533,1.590119,pas ceux
+utt_01204,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp74.wav,MM,ru,pas ceux,74,1.020000,1.630000,pas ceux
+utt_01205,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp11.wav,RN,ru,pas ceux,11,1.850000,2.520000,pas ceux
+utt_01206,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp19.wav,RN,ru,pas ceux,19,1.370000,2.040000,pas ceux
+utt_01207,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp25.wav,RN,ru,pas ceux,25,1.540000,2.010000,pas ceux
+utt_01208,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp39.wav,RN,ru,pas ceux,39,1.420000,2.110000,pas ceux
+utt_01209,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp56.wav,RN,ru,pas ceux,56,0.510000,1.100000,pas ceux
+utt_01210,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp74.wav,RN,ru,pas ceux,74,0.558672,1.170000,pas ceux
+utt_01211,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp11.wav,SD,fr,pas ceux,11,0.740000,1.210000,pas ceux
+utt_01212,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp19.wav,SD,fr,pas ceux,19,0.780000,1.190000,pas ceux
+utt_01213,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp25.wav,SD,fr,pas ceux,25,1.000000,1.420000,pas ceux
+utt_01214,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp39.wav,SD,fr,pas ceux,39,0.780000,1.330000,pas ceux
+utt_01215,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp56.wav,SD,fr,pas ceux,56,1.078451,1.530000,pas ceux
+utt_01216,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp74.wav,SD,fr,pas ceux,74,0.870000,1.280000,pas ceux
+utt_01217,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp11.wav,SH,fr,pas ceux,11,1.010049,1.360000,pas ceux
+utt_01218,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp19.wav,SH,fr,pas ceux,19,1.080000,1.400000,pas ceux
+utt_01219,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp25.wav,SH,fr,pas ceux,25,1.290000,1.600000,pas ceux
+utt_01220,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp39.wav,SH,fr,pas ceux,39,1.010000,1.340000,pas ceux
+utt_01221,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp56.wav,SH,fr,pas ceux,56,1.170000,1.508323,pas ceux
+utt_01222,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp74.wav,SH,fr,pas ceux,74,1.030000,1.360000,pas ceux
+utt_01223,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp19.wav,SV,fr,pas ceux,19,0.900000,1.320000,pas ceux
+utt_01224,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp25.wav,SV,fr,pas ceux,25,0.580000,1.030000,pas ceux
+utt_01225,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp39.wav,SV,fr,pas ceux,39,0.930000,1.360000,pas ceux
+utt_01226,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp56.wav,SV,fr,pas ceux,56,1.150000,1.549912,pas ceux
+utt_01227,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp74.wav,SV,fr,pas ceux,74,1.054848,1.450000,pas ceux
+utt_01228,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp11.wav,UR,ru,pas ceux,11,1.750000,2.176764,pas ceux
+utt_01229,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp19.wav,UR,ru,pas ceux,19,1.251109,1.610000,pas ceux
+utt_01230,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp25.wav,UR,ru,pas ceux,25,1.354491,1.716733,pas ceux
+utt_01231,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp39.wav,UR,ru,pas ceux,39,1.260000,1.695476,pas ceux
+utt_01232,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp56.wav,UR,ru,pas ceux,56,1.205794,1.514999,pas ceux
+utt_01233,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp74.wav,UR,ru,pas ceux,74,1.230000,1.610000,pas ceux
+utt_01234,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp11.wav,UV,ru,pas ceux,11,1.700000,2.419612,pas ceux
+utt_01235,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp19.wav,UV,ru,pas ceux,19,1.410000,2.030000,pas ceux
+utt_01236,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp25.wav,UV,ru,pas ceux,25,1.740000,2.340000,pas ceux
+utt_01237,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp39.wav,UV,ru,pas ceux,39,1.610000,2.182498,pas ceux
+utt_01238,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp56.wav,UV,ru,pas ceux,56,1.340000,1.890000,pas ceux
+utt_01239,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp74.wav,UV,ru,pas ceux,74,1.330000,1.935577,pas ceux
+utt_01240,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp11.wav,YC,fr,pas ceux,11,1.680000,2.210000,pas ceux
+utt_01241,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp19.wav,YC,fr,pas ceux,19,1.248365,1.678753,pas ceux
+utt_01242,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp25.wav,YC,fr,pas ceux,25,1.660000,2.200000,pas ceux
+utt_01243,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp39.wav,YC,fr,pas ceux,39,1.320000,1.790000,pas ceux
+utt_01244,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp56.wav,YC,fr,pas ceux,56,1.150000,1.640000,pas ceux
+utt_01245,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp74.wav,YC,fr,pas ceux,74,0.950000,1.430000,pas ceux
+utt_01246,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp12.wav,AB,ru,garage,12,1.081986,1.790000,garage
+utt_01247,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp35.wav,AB,ru,garage,35,0.850000,1.550000,garage
+utt_01248,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp47.wav,AB,ru,garage,47,0.863558,1.540000,garage
+utt_01249,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp55.wav,AB,ru,garage,55,0.834446,1.510000,garage
+utt_01250,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp66.wav,AB,ru,garage,66,0.720000,1.414720,garage
+utt_01251,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB/ab_rus_list1_FRcorp71.wav,AB,ru,garage,71,0.720000,1.350000,garage
+utt_01252,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp12.wav,AB2,ru,garage,12,1.260000,1.980000,garage
+utt_01253,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp35.wav,AB2,ru,garage,35,1.470000,2.080000,garage
+utt_01254,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp47.wav,AB2,ru,garage,47,1.390000,2.000000,garage
+utt_01255,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp55.wav,AB2,ru,garage,55,1.420000,1.950000,garage
+utt_01256,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp66.wav,AB2,ru,garage,66,1.240000,1.850000,garage
+utt_01257,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AB2/ab2_rus_list1_FRcorp71.wav,AB2,ru,garage,71,1.340000,1.920000,garage
+utt_01258,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp12.wav,AG,fr,garage,12,1.390000,1.910000,garage
+utt_01259,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp35.wav,AG,fr,garage,35,1.650000,2.100000,garage
+utt_01260,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp47.wav,AG,fr,garage,47,1.310000,1.770000,garage
+utt_01261,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp55.wav,AG,fr,garage,55,1.970000,2.450000,garage
+utt_01262,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp66.wav,AG,fr,garage,66,1.110000,1.530000,garage
+utt_01263,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AG/ag_fra_list1_FRcorp71.wav,AG,fr,garage,71,1.380000,1.830000,garage
+utt_01264,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp12.wav,AN,fr,garage,12,0.690000,1.060000,garage
+utt_01265,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp35.wav,AN,fr,garage,35,0.770000,1.170000,garage
+utt_01266,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp47.wav,AN,fr,garage,47,0.480000,0.890000,garage
+utt_01267,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp55.wav,AN,fr,garage,55,0.550000,0.980000,garage
+utt_01268,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp66.wav,AN,fr,garage,66,0.550000,0.970000,garage
+utt_01269,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AN/an_fra_list1_FRcorp71.wav,AN,fr,garage,71,0.590000,1.040000,garage
+utt_01270,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp12.wav,AR,fr,garage,12,0.520000,1.020000,garage
+utt_01271,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp35.wav,AR,fr,garage,35,0.540000,0.990000,garage
+utt_01272,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp47.wav,AR,fr,garage,47,0.590000,1.010000,garage
+utt_01273,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp55.wav,AR,fr,garage,55,0.660000,1.080000,garage
+utt_01274,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp66.wav,AR,fr,garage,66,0.660000,1.090000,garage
+utt_01275,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/AR/ar_fra_list1_FRcorp71.wav,AR,fr,garage,71,0.610000,1.060000,garage
+utt_01276,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp12.wav,CB,fr,garage,12,0.930000,1.390000,garage
+utt_01277,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp35.wav,CB,fr,garage,35,0.780000,1.360000,garage
+utt_01278,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp47.wav,CB,fr,garage,47,0.820000,1.360000,garage
+utt_01279,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp55.wav,CB,fr,garage,55,0.800000,1.420000,garage
+utt_01280,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp66.wav,CB,fr,garage,66,0.840000,1.370000,garage
+utt_01281,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/CB/cb_fra_list1_FRcorp71.wav,CB,fr,garage,71,0.800000,1.360000,garage
+utt_01282,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp12.wav,DD,ru,garage,12,0.950000,1.670000,garage
+utt_01283,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp35.wav,DD,ru,garage,35,0.770000,1.440000,garage
+utt_01284,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp47.wav,DD,ru,garage,47,0.720000,1.390000,garage
+utt_01285,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp55.wav,DD,ru,garage,55,0.760000,1.410000,garage
+utt_01286,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp66.wav,DD,ru,garage,66,0.490000,1.210000,garage
+utt_01287,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/DD/dd_rus_list1_FRcorp71.wav,DD,ru,garage,71,0.579068,1.180000,garage
+utt_01288,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp12.wav,KB,ru,garage,12,1.330574,2.020000,garage
+utt_01289,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp35.wav,KB,ru,garage,35,1.749994,2.470000,garage
+utt_01290,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp47.wav,KB,ru,garage,47,2.010000,2.836540,garage
+utt_01291,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp55.wav,KB,ru,garage,55,1.860000,2.510000,garage
+utt_01292,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp66.wav,KB,ru,garage,66,1.620000,2.422521,garage
+utt_01293,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KB/kb_rus_list1_FRcorp71.wav,KB,ru,garage,71,1.210000,1.908217,garage
+utt_01294,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp12.wav,KL,ru,garage,12,1.240000,1.640000,garage
+utt_01295,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp35.wav,KL,ru,garage,35,1.130000,1.590000,garage
+utt_01296,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp47.wav,KL,ru,garage,47,0.986985,1.380000,garage
+utt_01297,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp55.wav,KL,ru,garage,55,1.060000,1.450000,garage
+utt_01298,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp66.wav,KL,ru,garage,66,1.110000,1.550000,garage
+utt_01299,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KL/kl_rus_list1_FRcorp71.wav,KL,ru,garage,71,1.216839,1.580000,garage
+utt_01300,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp12.wav,KV,ru,garage,12,1.070000,1.740000,garage
+utt_01301,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp35.wav,KV,ru,garage,35,1.250000,1.860000,garage
+utt_01302,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp47.wav,KV,ru,garage,47,0.830575,1.450000,garage
+utt_01303,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp55.wav,KV,ru,garage,55,0.957626,1.570000,garage
+utt_01304,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp66.wav,KV,ru,garage,66,0.710000,1.290000,garage
+utt_01305,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/KV/kv_rus_list1_FRcorp71.wav,KV,ru,garage,71,0.900000,1.490000,garage
+utt_01306,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp12.wav,MD,fr,garage,12,0.670000,1.173924,garage
+utt_01307,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp35.wav,MD,fr,garage,35,0.570000,1.107766,garage
+utt_01308,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp47.wav,MD,fr,garage,47,0.720000,1.200000,garage
+utt_01309,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp55.wav,MD,fr,garage,55,0.860000,1.300000,garage
+utt_01310,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp66.wav,MD,fr,garage,66,0.436783,0.780000,garage
+utt_01311,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MD/md_fra_list1_FRcorp71.wav,MD,fr,garage,71,0.610000,0.990000,garage
+utt_01312,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp12.wav,MM,ru,garage,12,0.800000,1.390000,garage
+utt_01313,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp35.wav,MM,ru,garage,35,0.790000,1.470000,garage
+utt_01314,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp47.wav,MM,ru,garage,47,0.840000,1.510000,garage
+utt_01315,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp55.wav,MM,ru,garage,55,0.910000,1.560000,garage
+utt_01316,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp66.wav,MM,ru,garage,66,0.840000,1.490000,garage
+utt_01317,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/MM/mm_rus_list1_FRcorp71.wav,MM,ru,garage,71,0.860000,1.498277,garage
+utt_01318,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp12.wav,RN,ru,garage,12,1.120000,1.790000,garage
+utt_01319,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp35.wav,RN,ru,garage,35,0.540000,1.150000,garage
+utt_01320,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp47.wav,RN,ru,garage,47,0.560000,1.250000,garage
+utt_01321,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp55.wav,RN,ru,garage,55,0.580000,1.210000,garage
+utt_01322,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp66.wav,RN,ru,garage,66,0.492865,1.170000,garage
+utt_01323,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/RN/rn_rus_list1_FRcorp71.wav,RN,ru,garage,71,0.538304,1.130000,garage
+utt_01324,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp12.wav,SD,fr,garage,12,0.710000,1.250000,garage
+utt_01325,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp35.wav,SD,fr,garage,35,0.840000,1.320000,garage
+utt_01326,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp47.wav,SD,fr,garage,47,0.890000,1.430000,garage
+utt_01327,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp55.wav,SD,fr,garage,55,0.780000,1.280000,garage
+utt_01328,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp66.wav,SD,fr,garage,66,0.820000,1.250000,garage
+utt_01329,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SD/sd_fra_list1_FRcorp71.wav,SD,fr,garage,71,0.820000,1.270000,garage
+utt_01330,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp12.wav,SH,fr,garage,12,1.200000,1.530000,garage
+utt_01331,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp35.wav,SH,fr,garage,35,1.010000,1.340000,garage
+utt_01332,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp47.wav,SH,fr,garage,47,1.100000,1.450000,garage
+utt_01333,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp55.wav,SH,fr,garage,55,0.910000,1.270000,garage
+utt_01334,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp66.wav,SH,fr,garage,66,1.070000,1.402159,garage
+utt_01335,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SH/sh_fra_list1_FRcorp71.wav,SH,fr,garage,71,0.940000,1.320000,garage
+utt_01336,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp12.wav,SV,fr,garage,12,1.100000,1.550000,garage
+utt_01337,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp35.wav,SV,fr,garage,35,0.950000,1.440000,garage
+utt_01338,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp47.wav,SV,fr,garage,47,1.159749,1.640000,garage
+utt_01339,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp55.wav,SV,fr,garage,55,1.070000,1.560000,garage
+utt_01340,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp66.wav,SV,fr,garage,66,1.070000,1.500000,garage
+utt_01341,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/SV/sv_fra_list1_FRcorp71.wav,SV,fr,garage,71,1.058477,1.540000,garage
+utt_01342,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp12.wav,UR,ru,garage,12,1.127166,1.530000,garage
+utt_01343,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp35.wav,UR,ru,garage,35,1.008466,1.440000,garage
+utt_01344,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp47.wav,UR,ru,garage,47,1.083843,1.510000,garage
+utt_01345,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp55.wav,UR,ru,garage,55,1.060000,1.480000,garage
+utt_01346,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp66.wav,UR,ru,garage,66,1.211711,1.669194,garage
+utt_01347,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UR/ur_rus_list1_FRcorp71.wav,UR,ru,garage,71,1.012238,1.390000,garage
+utt_01348,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp12.wav,UV,ru,garage,12,1.290903,1.810000,garage
+utt_01349,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp35.wav,UV,ru,garage,35,1.151032,1.670000,garage
+utt_01350,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp47.wav,UV,ru,garage,47,1.510000,2.000000,garage
+utt_01351,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp55.wav,UV,ru,garage,55,1.231615,1.780000,garage
+utt_01352,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp66.wav,UV,ru,garage,66,1.450000,1.990000,garage
+utt_01353,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/UV/uv_rus_list1_FRcorp71.wav,UV,ru,garage,71,1.319100,1.850000,garage
+utt_01354,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp12.wav,YC,fr,garage,12,1.310000,1.870000,garage
+utt_01355,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp35.wav,YC,fr,garage,35,1.252679,1.770000,garage
+utt_01356,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp47.wav,YC,fr,garage,47,1.170000,1.690000,garage
+utt_01357,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp55.wav,YC,fr,garage,55,1.375904,1.880000,garage
+utt_01358,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp66.wav,YC,fr,garage,66,0.950000,1.440000,garage
+utt_01359,data/raw/audio/wav_et_textgrids/FRcorp_textgrids_only/YC/yc_fra_list1_FRcorp71.wav,YC,fr,garage,71,0.910000,1.390000,garage
