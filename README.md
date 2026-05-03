@@ -32,18 +32,8 @@ Then run:
 dvc repro
 ```
 
-or run stages manually:
-
-```bash
-.venv/bin/python src/prepare_data.py
-.venv/bin/python src/extract_features.py
-.venv/bin/python src/convert_precision.py
-.venv/bin/python src/compute_distances.py
-.venv/bin/python src/make_plots.py
-```
 
 Final outputs:
 
 - `results/distances/summary.csv`
-- `figures/*.svg`
-- `reports/final_report.md`
+
